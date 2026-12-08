@@ -1,0 +1,116 @@
+{
+  "description": "Pre-handoff causal oracle ablation isolating hybrid K[D] bottleneck (reconstructed verbatim from session diagnostic log task-455.log).",
+  "provenance_log": "task-455.log",
+  "ablation_modes": {
+    "gga": "Semilocal PBE pseudo-Fock (K_HF = 0)",
+    "FIXED_RHO+K[D_gga]": "Self-consistent rho_* Coulomb + V_xc^hyb + K[D_gga] (1 extra Fock build counted in numerator)",
+    "upper_Kgt": "Causal upper bound using converged ground-truth density inside exact exchange: H_core + J[c_*] + V_xc^hyb[c_*] - K[D_gt]"
+  },
+  "results": [
+    {
+      "sample_id": "T1x_sid4439",
+      "natoms": 5,
+      "spin": 0,
+      "functionals": {
+        "B3LYP": {
+          "baseline_cycles": 10,
+          "gga": {"cycles": 8, "ric_pct": 80.0},
+          "fixed_rho_k_dgga": {"extra_fock": 1, "scf_cycles": 7, "eff_cycles": 8, "eric_pct": 80.0, "dD_norm": 0.0607},
+          "upper_Kgt": {"cycles": 4, "ric_pct": 40.0}
+        },
+        "PBE0": {
+          "baseline_cycles": 9,
+          "gga": {"cycles": 8, "ric_pct": 88.9},
+          "fixed_rho_k_dgga": {"extra_fock": 1, "scf_cycles": 7, "eff_cycles": 8, "eric_pct": 88.9, "dD_norm": 0.0651},
+          "upper_Kgt": {"cycles": 4, "ric_pct": 44.4}
+        },
+        "hyb_gga_xc_wb97x_d": {
+          "baseline_cycles": 10,
+          "gga": {"cycles": 8, "ric_pct": 80.0},
+          "fixed_rho_k_dgga": {"extra_fock": 1, "scf_cycles": 8, "eff_cycles": 9, "eric_pct": 90.0, "dD_norm": 0.1408},
+          "upper_Kgt": {"cycles": 4, "ric_pct": 40.0}
+        }
+      }
+    },
+    {
+      "sample_id": "T1x_sid4120",
+      "natoms": 11,
+      "spin": 0,
+      "functionals": {
+        "B3LYP": {
+          "baseline_cycles": 12,
+          "gga": {"cycles": 10, "ric_pct": 83.3},
+          "fixed_rho_k_dgga": {"extra_fock": 1, "scf_cycles": 9, "eff_cycles": 10, "eric_pct": 83.3, "dD_norm": 0.1382},
+          "upper_Kgt": {"cycles": 4, "ric_pct": 33.3}
+        },
+        "PBE0": {
+          "baseline_cycles": 12,
+          "gga": {"cycles": 10, "ric_pct": 83.3},
+          "fixed_rho_k_dgga": {"extra_fock": 1, "scf_cycles": 9, "eff_cycles": 10, "eric_pct": 83.3, "dD_norm": 0.1507},
+          "upper_Kgt": {"cycles": 4, "ric_pct": 33.3}
+        },
+        "hyb_gga_xc_wb97x_d": {
+          "baseline_cycles": 13,
+          "gga": {"cycles": 11, "ric_pct": 84.6},
+          "fixed_rho_k_dgga": {"extra_fock": 1, "scf_cycles": 11, "eff_cycles": 12, "eric_pct": 92.3, "dD_norm": 0.3254},
+          "upper_Kgt": {"cycles": 4, "ric_pct": 30.8}
+        }
+      }
+    },
+    {
+      "sample_id": "TRIP50_27-TS",
+      "natoms": 6,
+      "spin": 2,
+      "functionals": {
+        "B3LYP": {
+          "baseline_cycles": 17,
+          "gga": {"cycles": 14, "ric_pct": 82.4},
+          "fixed_rho_k_dgga": {"extra_fock": 1, "scf_cycles": 14, "eff_cycles": 15, "eric_pct": 88.2, "dD_norm": 0.1396},
+          "upper_Kgt": {"cycles": 8, "ric_pct": 47.1}
+        },
+        "PBE0": {
+          "baseline_cycles": 17,
+          "gga": {"cycles": 14, "ric_pct": 82.4},
+          "fixed_rho_k_dgga": {"extra_fock": 1, "scf_cycles": 11, "eff_cycles": 12, "eric_pct": 70.6, "dD_norm": 0.2115},
+          "upper_Kgt": {"cycles": 8, "ric_pct": 47.1}
+        },
+        "hyb_gga_xc_wb97x_d": {
+          "baseline_cycles": 19,
+          "gga": {"cycles": 17, "ric_pct": 89.5},
+          "fixed_rho_k_dgga": {"extra_fock": 1, "scf_cycles": 16, "eff_cycles": 17, "eric_pct": 89.5, "dD_norm": 0.2711},
+          "upper_Kgt": {"cycles": 7, "ric_pct": 36.8}
+        }
+      }
+    },
+    {
+      "sample_id": "TRIP50_19-TS",
+      "natoms": 11,
+      "spin": 2,
+      "functionals": {
+        "B3LYP": {
+          "baseline_cycles": 19,
+          "gga": {"cycles": 16, "ric_pct": 84.2},
+          "fixed_rho_k_dgga": {"extra_fock": 1, "scf_cycles": 16, "eff_cycles": 17, "eric_pct": 89.5, "dD_norm": 0.0733},
+          "upper_Kgt": {"cycles": 8, "ric_pct": 42.1}
+        },
+        "PBE0": {
+          "baseline_cycles": 20,
+          "gga": {"cycles": 12, "ric_pct": 60.0},
+          "fixed_rho_k_dgga": {"extra_fock": 1, "scf_cycles": 11, "eff_cycles": 12, "eric_pct": 60.0, "dD_norm": 0.1005},
+          "upper_Kgt": {"cycles": 7, "ric_pct": 35.0}
+        },
+        "hyb_gga_xc_wb97x_d": {
+          "baseline_cycles": 23,
+          "gga": {"cycles": 19, "ric_pct": 82.6},
+          "fixed_rho_k_dgga": {"extra_fock": 1, "scf_cycles": 18, "eff_cycles": 19, "eric_pct": 82.6, "dD_norm": 0.1235},
+          "upper_Kgt": {"cycles": 6, "ric_pct": 26.1}
+        }
+      }
+    }
+  ],
+  "summary_ranges_pct": {
+    "upper_Kgt_all": [26.1, 47.1],
+    "upper_Kgt_wb97xd": [26.1, 40.0],
+    "upper_Kgt_b3lyp_pbe0": [33.3, 47.1]
+  }
+}

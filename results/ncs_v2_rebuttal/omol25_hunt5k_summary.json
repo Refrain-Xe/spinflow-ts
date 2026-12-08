@@ -1,0 +1,13 @@
+{
+  "n_total_clean": 2163,
+  "n_ms0_clean": 1905,
+  "n_official_bs": 302,
+  "n_official_closed": 1584,
+  "nn_wall_s": 3.4383015111088753,
+  "nn_ms_per_mol": 1.804882682996785,
+  "bs_recall_p30": 228,
+  "n_closed_flagged_p30": 81,
+  "n_candidates_verified": 35,
+  "n_svp_hits": 9,
+  "n_verified_beats_official_gbw": 6
+}

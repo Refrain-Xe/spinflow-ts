@@ -1,0 +1,429 @@
+panel,regime,sample_id,metric,value
+Fig5a_BSUNO_CASSCF_open8,Benzo-Bergman,bergman_benzo,raw_dE_CAS / semi_dE_CAS,32.376 / 0.323
+Fig5a_BSUNO_CASSCF_open8,Bergman (parent),bergman_parent,raw_dE_CAS / semi_dE_CAS,14.175 / 0.000
+Fig5a_BSUNO_CASSCF_open8,C2H4 (2+2)*,ethylene_2p2_dirad,raw_dE_CAS / semi_dE_CAS,8.769 / 0.008
+Fig5a_BSUNO_CASSCF_open8,TME rotation,tme_rotation,raw_dE_CAS / semi_dE_CAS,8.205 / -0.000
+Fig5a_BSUNO_CASSCF_open8,F2-Bergman,bergman_difluoro,raw_dE_CAS / semi_dE_CAS,7.781 / -15.020
+Fig5a_BSUNO_CASSCF_open8,Myers-Saito*,myers_saito,raw_dE_CAS / semi_dE_CAS,7.029 / -0.000
+Fig5a_BSUNO_CASSCF_open8,C2F4 (2+2),tfe_2p2_dimer,raw_dE_CAS / semi_dE_CAS,0.000 / 0.000
+Fig5a_BSUNO_CASSCF_open8,p-Xylylene twist,pxylylene_twist,raw_dE_CAS / semi_dE_CAS,-10.247 / 0.108
+Fig5a_BSUNO_CASSCF_closed8,Classic-16 closed-shell,cyclobutene_disrot,raw_dE_CAS,0.0
+Fig5a_BSUNO_CASSCF_closed8,Classic-16 closed-shell,ozone_acetylene,raw_dE_CAS,0.0
+Fig5a_BSUNO_CASSCF_closed8,Classic-16 closed-shell,ozone_ethylene,raw_dE_CAS,0.0
+Fig5a_BSUNO_CASSCF_closed8,Classic-16 closed-shell,n2o_ethylene,raw_dE_CAS,0.0
+Fig5a_BSUNO_CASSCF_closed8,Classic-16 closed-shell,cope_chair,raw_dE_CAS,0.0
+Fig5a_BSUNO_CASSCF_closed8,Classic-16 closed-shell,cope_boat,raw_dE_CAS,0.0
+Fig5a_BSUNO_CASSCF_closed8,Classic-16 closed-shell,semibullvalene_cope,raw_dE_CAS,0.0
+Fig5a_BSUNO_CASSCF_closed8,Classic-16 closed-shell,barbaralane_cope,raw_dE_CAS,-0.0
+Fig5b_boundaries_summary,"In-domain Test-287 (Z2-SpinFlow, n=287)",summary,median_kcal (p25-p75),19.53 (11.12-36.58)
+Fig5b_boundaries_summary,"Oracle Closed (41–98a, n=40)",summary,median_kcal (p25-p75),2.83 (2.07-3.66)
+Fig5b_boundaries_summary,"Oracle Anions (q=−1, n=7)",summary,median_kcal (p25-p75),6.05 (2.68-235.58)
+Fig5b_boundaries_summary,"OMol25 OOD BS (5–23a, n=13)",summary,median_kcal (p25-p75),23.76 (11.71-59.21)
+Fig5b_boundaries_summary,"OMol25 OOD Neutral (45–120a, n=34)",summary,median_kcal (p25-p75),99.85 (67.07-144.36)
+Fig5b_boundaries_summary,"OMol25 OOD Charged (47–66a, n=6)",summary,median_kcal (p25-p75),157.91 (95.17-230.73)
+Fig5b_boundaries_summary,"Oracle Cations (q=+1, n=13)",summary,median_kcal (p25-p75),283.39 (5.30-442.38)
+Fig5b_boundaries_summary,3d Metals ROST61 (RSH vs +K_atom),summary,range_kcal,"186.14-283.99 (K_atom: 96.39-229.72, med 163.1)"
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid98_TS,abs_e0_kcal,214.8995
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid99_TS,abs_e0_kcal,67.3454
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid100_TS,abs_e0_kcal,10.4639
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid101_TS,abs_e0_kcal,35.0764
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid102_TS,abs_e0_kcal,16.9121
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid103_TS,abs_e0_kcal,9.2681
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid104_TS,abs_e0_kcal,5.6986
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid105_TS,abs_e0_kcal,9.2525
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid106_TS,abs_e0_kcal,12.2583
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid107_TS,abs_e0_kcal,16.8518
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid108_TS,abs_e0_kcal,18.6545
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid109_TS,abs_e0_kcal,9.4316
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid110_TS,abs_e0_kcal,57.6544
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid249_TS,abs_e0_kcal,18.9691
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid250_TS,abs_e0_kcal,17.1936
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid251_TS,abs_e0_kcal,16.8601
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid252_TS,abs_e0_kcal,18.0681
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid253_TS,abs_e0_kcal,10.7282
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid344_TS,abs_e0_kcal,21.9827
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid345_TS,abs_e0_kcal,10.8716
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid346_TS,abs_e0_kcal,60.2201
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid347_TS,abs_e0_kcal,84.9009
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid892_TS,abs_e0_kcal,18.8911
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid893_TS,abs_e0_kcal,12.9623
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid894_TS,abs_e0_kcal,21.3632
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid895_TS,abs_e0_kcal,11.4025
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid896_TS,abs_e0_kcal,46.6719
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid1061_TS,abs_e0_kcal,4.4086
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid1062_TS,abs_e0_kcal,8.2334
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid1063_TS,abs_e0_kcal,15.6369
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid1064_TS,abs_e0_kcal,36.9799
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid1065_TS,abs_e0_kcal,9.4792
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid1066_TS,abs_e0_kcal,6.0922
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid1083_TS,abs_e0_kcal,5.0424
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid1084_TS,abs_e0_kcal,4.9969
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid1085_TS,abs_e0_kcal,23.7128
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid1086_TS,abs_e0_kcal,20.526
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid1087_TS,abs_e0_kcal,13.8936
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid1088_TS,abs_e0_kcal,4.023
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid1089_TS,abs_e0_kcal,14.0658
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid1090_TS,abs_e0_kcal,33.4158
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid1091_TS,abs_e0_kcal,30.7866
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid1092_TS,abs_e0_kcal,16.9932
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid1093_TS,abs_e0_kcal,10.5404
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid1094_TS,abs_e0_kcal,251.6893
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid1095_TS,abs_e0_kcal,20.2599
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid1143_TS,abs_e0_kcal,16.1299
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid1144_TS,abs_e0_kcal,27.6849
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid1145_TS,abs_e0_kcal,34.1721
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid1146_TS,abs_e0_kcal,16.7712
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid1147_TS,abs_e0_kcal,25.5843
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid1148_TS,abs_e0_kcal,45.3071
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid1149_TS,abs_e0_kcal,34.6057
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid1150_TS,abs_e0_kcal,18.8589
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid1151_TS,abs_e0_kcal,8.4233
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid1152_TS,abs_e0_kcal,19.8219
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid1153_TS,abs_e0_kcal,126.7813
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid1154_TS,abs_e0_kcal,82.8779
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid1155_TS,abs_e0_kcal,96.2269
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid1156_TS,abs_e0_kcal,4.7587
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid1157_TS,abs_e0_kcal,18.89
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid1158_TS,abs_e0_kcal,182.1358
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid1274_TS,abs_e0_kcal,7.3175
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid1275_TS,abs_e0_kcal,12.1027
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid1276_TS,abs_e0_kcal,6.9284
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid1277_TS,abs_e0_kcal,8.6153
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid1278_TS,abs_e0_kcal,16.7529
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid1279_TS,abs_e0_kcal,6.6709
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid1280_TS,abs_e0_kcal,7.8409
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid1281_TS,abs_e0_kcal,8.804
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid1282_TS,abs_e0_kcal,25.3041
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid1283_TS,abs_e0_kcal,87.2258
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid1284_TS,abs_e0_kcal,5.1974
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid1285_TS,abs_e0_kcal,4.9281
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid1286_TS,abs_e0_kcal,24.4453
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid1287_TS,abs_e0_kcal,8.4368
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid1317_TS,abs_e0_kcal,30.1786
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid1318_TS,abs_e0_kcal,34.4097
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid1319_TS,abs_e0_kcal,37.2167
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid1320_TS,abs_e0_kcal,23.6509
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid1321_TS,abs_e0_kcal,8.5162
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid1322_TS,abs_e0_kcal,25.1193
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid1784_TS,abs_e0_kcal,4.2238
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid1785_TS,abs_e0_kcal,64.9415
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid1786_TS,abs_e0_kcal,29.9307
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid1787_TS,abs_e0_kcal,10.3243
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid1788_TS,abs_e0_kcal,40.891
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid1789_TS,abs_e0_kcal,48.0996
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid1790_TS,abs_e0_kcal,39.6598
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid1791_TS,abs_e0_kcal,41.1392
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid1792_TS,abs_e0_kcal,31.2405
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid1825_TS,abs_e0_kcal,30.8711
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid1826_TS,abs_e0_kcal,7.3356
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid1827_TS,abs_e0_kcal,123.9971
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid1828_TS,abs_e0_kcal,65.5399
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid1829_TS,abs_e0_kcal,29.1997
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid1830_TS,abs_e0_kcal,57.5045
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid1883_TS,abs_e0_kcal,21.0112
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid1961_TS,abs_e0_kcal,5.4594
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid1962_TS,abs_e0_kcal,18.5673
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid2548_TS,abs_e0_kcal,12.4842
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid2549_TS,abs_e0_kcal,10.2382
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid2550_TS,abs_e0_kcal,84.9917
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid2551_TS,abs_e0_kcal,30.8144
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid2552_TS,abs_e0_kcal,27.388
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid2553_TS,abs_e0_kcal,22.6681
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid2554_TS,abs_e0_kcal,13.9884
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid2555_TS,abs_e0_kcal,5.9656
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid2556_TS,abs_e0_kcal,30.8575
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid2557_TS,abs_e0_kcal,32.698
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid3101_TS,abs_e0_kcal,17.0369
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid3102_TS,abs_e0_kcal,19.1378
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid3103_TS,abs_e0_kcal,264.0699
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid3104_TS,abs_e0_kcal,33.7791
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid3105_TS,abs_e0_kcal,3.2929
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid3106_TS,abs_e0_kcal,10.292
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid3107_TS,abs_e0_kcal,13.794
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid3108_TS,abs_e0_kcal,9.1484
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid3109_TS,abs_e0_kcal,14.083
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid3682_TS,abs_e0_kcal,9.2418
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid3683_TS,abs_e0_kcal,3.5876
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid3684_TS,abs_e0_kcal,3.7251
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid3685_TS,abs_e0_kcal,3.5314
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid4002_TS,abs_e0_kcal,19.0484
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid4003_TS,abs_e0_kcal,25.4042
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid4004_TS,abs_e0_kcal,234.896
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid4005_TS,abs_e0_kcal,15.7531
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid4060_TS,abs_e0_kcal,17.8751
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid4061_TS,abs_e0_kcal,6.7823
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid4062_TS,abs_e0_kcal,18.3813
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid4063_TS,abs_e0_kcal,16.6998
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid4103_TS,abs_e0_kcal,7.8788
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid4104_TS,abs_e0_kcal,4.223
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid4105_TS,abs_e0_kcal,11.6179
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid4106_TS,abs_e0_kcal,15.2554
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid4107_TS,abs_e0_kcal,41.5068
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid4108_TS,abs_e0_kcal,66.2361
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid4109_TS,abs_e0_kcal,22.5748
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid4110_TS,abs_e0_kcal,21.4327
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid4111_TS,abs_e0_kcal,10.9059
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid4112_TS,abs_e0_kcal,15.2262
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid4113_TS,abs_e0_kcal,15.2033
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid4114_TS,abs_e0_kcal,14.6879
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid4115_TS,abs_e0_kcal,4.5973
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid4116_TS,abs_e0_kcal,12.6543
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid4117_TS,abs_e0_kcal,35.6249
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid4118_TS,abs_e0_kcal,29.443
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid4119_TS,abs_e0_kcal,8.0165
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid4120_TS,abs_e0_kcal,3.8675
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid4121_TS,abs_e0_kcal,21.0432
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid4122_TS,abs_e0_kcal,5.5497
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid4123_TS,abs_e0_kcal,180.8437
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid4124_TS,abs_e0_kcal,14.3528
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid4439_TS,abs_e0_kcal,76.6233
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid4440_TS,abs_e0_kcal,33.6968
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid4441_TS,abs_e0_kcal,21.8725
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid4442_TS,abs_e0_kcal,3.6715
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid4497_TS,abs_e0_kcal,18.723
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid4498_TS,abs_e0_kcal,15.0059
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid4499_TS,abs_e0_kcal,13.0727
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid4500_TS,abs_e0_kcal,20.0846
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid4511_TS,abs_e0_kcal,16.4852
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid4512_TS,abs_e0_kcal,21.2677
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid4513_TS,abs_e0_kcal,9.1572
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid4514_TS,abs_e0_kcal,9.0796
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid4515_TS,abs_e0_kcal,5.4931
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid4516_TS,abs_e0_kcal,49.5564
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid4517_TS,abs_e0_kcal,42.2376
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid4518_TS,abs_e0_kcal,29.4473
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid4519_TS,abs_e0_kcal,4.4787
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid4520_TS,abs_e0_kcal,16.6214
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid4521_TS,abs_e0_kcal,10.8302
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid4522_TS,abs_e0_kcal,14.052
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid4523_TS,abs_e0_kcal,419.608
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid5687_TS,abs_e0_kcal,46.978
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid5688_TS,abs_e0_kcal,60.7409
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid5689_TS,abs_e0_kcal,49.5445
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid5690_TS,abs_e0_kcal,13.1385
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid5691_TS,abs_e0_kcal,53.18
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid5692_TS,abs_e0_kcal,15.2838
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid5693_TS,abs_e0_kcal,78.2857
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid5694_TS,abs_e0_kcal,32.7079
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid5695_TS,abs_e0_kcal,49.3066
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid5696_TS,abs_e0_kcal,36.926
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid5697_TS,abs_e0_kcal,33.2044
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid5967_TS,abs_e0_kcal,18.5071
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid5968_TS,abs_e0_kcal,48.7051
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid5969_TS,abs_e0_kcal,33.4714
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid5970_TS,abs_e0_kcal,37.2619
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid6187_TS,abs_e0_kcal,38.0163
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid6188_TS,abs_e0_kcal,45.5595
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid6189_TS,abs_e0_kcal,23.6413
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid6190_TS,abs_e0_kcal,12.1419
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid6191_TS,abs_e0_kcal,61.5308
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid6192_TS,abs_e0_kcal,55.6834
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid6193_TS,abs_e0_kcal,51.5416
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid6194_TS,abs_e0_kcal,26.1349
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid6195_TS,abs_e0_kcal,26.216
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid6196_TS,abs_e0_kcal,13.6627
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid6197_TS,abs_e0_kcal,77.8149
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid6198_TS,abs_e0_kcal,20.7999
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid7059_TS,abs_e0_kcal,3.2577
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid7060_TS,abs_e0_kcal,94.0869
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid7061_TS,abs_e0_kcal,8.1388
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid7062_TS,abs_e0_kcal,7.6956
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid7063_TS,abs_e0_kcal,58.2389
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid7064_TS,abs_e0_kcal,359.8272
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid7475_TS,abs_e0_kcal,43.857
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid7476_TS,abs_e0_kcal,19.635
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid7477_TS,abs_e0_kcal,9.9108
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid7478_TS,abs_e0_kcal,43.384
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid7547_TS,abs_e0_kcal,35.4449
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid7548_TS,abs_e0_kcal,96.243
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid7549_TS,abs_e0_kcal,29.3297
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid7550_TS,abs_e0_kcal,11.3358
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid7936_TS,abs_e0_kcal,28.5584
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid7937_TS,abs_e0_kcal,45.731
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid7938_TS,abs_e0_kcal,9.6291
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid7939_TS,abs_e0_kcal,24.8975
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid7940_TS,abs_e0_kcal,6.6043
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid7941_TS,abs_e0_kcal,22.8426
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid7942_TS,abs_e0_kcal,56.2823
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid7943_TS,abs_e0_kcal,34.8753
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid7944_TS,abs_e0_kcal,4.6752
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid7945_TS,abs_e0_kcal,52.8113
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid7946_TS,abs_e0_kcal,18.6993
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid7947_TS,abs_e0_kcal,113.5265
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid7948_TS,abs_e0_kcal,28.493
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid7949_TS,abs_e0_kcal,36.9066
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid7950_TS,abs_e0_kcal,14.1359
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid7951_TS,abs_e0_kcal,15.5223
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid7952_TS,abs_e0_kcal,21.3247
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid7953_TS,abs_e0_kcal,13.0401
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid7954_TS,abs_e0_kcal,18.4204
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid7955_TS,abs_e0_kcal,19.1581
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid7956_TS,abs_e0_kcal,40.3975
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid7957_TS,abs_e0_kcal,17.1998
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid7958_TS,abs_e0_kcal,19.5336
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid7959_TS,abs_e0_kcal,32.7859
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid7960_TS,abs_e0_kcal,31.5713
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid7961_TS,abs_e0_kcal,9.7558
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid8548_TS,abs_e0_kcal,15.1448
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid8549_TS,abs_e0_kcal,36.2617
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid8550_TS,abs_e0_kcal,50.1133
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid8551_TS,abs_e0_kcal,11.761
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid8825_TS,abs_e0_kcal,16.0468
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid8826_TS,abs_e0_kcal,10.4869
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid8827_TS,abs_e0_kcal,41.3909
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid8828_TS,abs_e0_kcal,8.7373
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid8829_TS,abs_e0_kcal,3.4832
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid8830_TS,abs_e0_kcal,18.0207
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid8831_TS,abs_e0_kcal,26.7719
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid8832_TS,abs_e0_kcal,101.7774
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid8833_TS,abs_e0_kcal,9.3995
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid8834_TS,abs_e0_kcal,14.7116
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid8835_TS,abs_e0_kcal,19.1685
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid8836_TS,abs_e0_kcal,9.675
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid8837_TS,abs_e0_kcal,10.5381
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid8838_TS,abs_e0_kcal,20.6511
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid8839_TS,abs_e0_kcal,14.1381
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid8840_TS,abs_e0_kcal,21.88
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid8841_TS,abs_e0_kcal,49.4962
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid8842_TS,abs_e0_kcal,34.4239
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid8843_TS,abs_e0_kcal,32.112
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid8844_TS,abs_e0_kcal,43.4785
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid8884_TS,abs_e0_kcal,24.4897
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid8885_TS,abs_e0_kcal,14.5936
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid8946_TS,abs_e0_kcal,31.3912
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid8967_TS,abs_e0_kcal,44.2426
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid9058_TS,abs_e0_kcal,52.5825
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid9059_TS,abs_e0_kcal,20.3613
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid9060_TS,abs_e0_kcal,17.5869
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid9079_TS,abs_e0_kcal,10.7875
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid9080_TS,abs_e0_kcal,8.6184
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid9082_TS,abs_e0_kcal,39.3792
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid9083_TS,abs_e0_kcal,18.9389
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid9246_TS,abs_e0_kcal,4.1791
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid9303_TS,abs_e0_kcal,38.0809
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid9592_TS,abs_e0_kcal,11.4096
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid9593_TS,abs_e0_kcal,29.6976
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid9661_TS,abs_e0_kcal,20.1324
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid9662_TS,abs_e0_kcal,26.1008
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid9663_TS,abs_e0_kcal,94.8742
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid9925_TS,abs_e0_kcal,54.7049
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid10005_TS,abs_e0_kcal,13.4187
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid10053_TS,abs_e0_kcal,66.7106
+Fig5b_boundaries_per_molecule,"In-domain Test-287 (Z2-SpinFlow, n=287)",T1x_sid10054_TS,abs_e0_kcal,8.1046
+Fig5b_boundaries_per_molecule,"Oracle Closed (41–98a, n=40)",007_neutral_pdb__pdb_fragments_300K__1dbj_HBS01_state0_0_1_88437259_ligstate0_0_1,abs_e0_kcal,3.6763
+Fig5b_boundaries_per_molecule,"Oracle Closed (41–98a, n=40)",010_neutral_pdb__pdb_fragments_300K__2xog_BBS01_state0_0_1_ZINC000994636088_ligstate1_0_1,abs_e0_kcal,3.5856
+Fig5b_boundaries_per_molecule,"Oracle Closed (41–98a, n=40)",012_neutral_pdb__pdb_fragments_300K__2j0d_ABS02_state0_0_1_ZINC001188191861_ligstate1_0_1,abs_e0_kcal,3.2555
+Fig5b_boundaries_per_molecule,"Oracle Closed (41–98a, n=40)",014_neutral_pdb__pdb_fragments_300K__3kmr_ABS02_state0_-1_1_ZINC000016225303_ligstate1_0_1,abs_e0_kcal,7.4502
+Fig5b_boundaries_per_molecule,"Oracle Closed (41–98a, n=40)",015_neutral_pdb__pdb_fragments_300K__2xke_ABS01_state0_-1_1_CHEMBL1802143_ligstate2_0_1,abs_e0_kcal,4.2933
+Fig5b_boundaries_per_molecule,"Oracle Closed (41–98a, n=40)",016_neutral_geom__geom_orca6__geom_108191660_0_1,abs_e0_kcal,4.3282
+Fig5b_boundaries_per_molecule,"Oracle Closed (41–98a, n=40)",018_neutral_geom__geom_orca6__geom_103033755_0_1,abs_e0_kcal,2.2898
+Fig5b_boundaries_per_molecule,"Oracle Closed (41–98a, n=40)",019_neutral_geom__geom_orca6__geom_96180035_0_1,abs_e0_kcal,1.7248
+Fig5b_boundaries_per_molecule,"Oracle Closed (41–98a, n=40)",022_neutral_geom__geom_orca6__geom_116928586_0_1,abs_e0_kcal,2.8449
+Fig5b_boundaries_per_molecule,"Oracle Closed (41–98a, n=40)",023_neutral_geom__geom_orca6__geom_109484467_0_1,abs_e0_kcal,2.2578
+Fig5b_boundaries_per_molecule,"Oracle Closed (41–98a, n=40)",024_neutral_geom__geom_orca6__geom_111801746_0_1,abs_e0_kcal,3.2634
+Fig5b_boundaries_per_molecule,"Oracle Closed (41–98a, n=40)",025_neutral_geom__geom_orca6__geom_104648509_0_1,abs_e0_kcal,2.0345
+Fig5b_boundaries_per_molecule,"Oracle Closed (41–98a, n=40)",026_neutral_geom__geom_orca6__geom_107736722_0_1,abs_e0_kcal,2.2199
+Fig5b_boundaries_per_molecule,"Oracle Closed (41–98a, n=40)",027_neutral_geom__geom_orca6__geom_106417051_0_1,abs_e0_kcal,2.8213
+Fig5b_boundaries_per_molecule,"Oracle Closed (41–98a, n=40)",028_neutral_geom__geom_orca6__geom_102631921_0_1,abs_e0_kcal,4.2013
+Fig5b_boundaries_per_molecule,"Oracle Closed (41–98a, n=40)",029_neutral_geom__geom_orca6__geom_109853927_0_1,abs_e0_kcal,4.3784
+Fig5b_boundaries_per_molecule,"Oracle Closed (41–98a, n=40)",030_neutral_geom__geom_orca6__geom_91291226_0_1,abs_e0_kcal,2.0669
+Fig5b_boundaries_per_molecule,"Oracle Closed (41–98a, n=40)",031_neutral_geom__geom_orca6__geom_93286184_0_1,abs_e0_kcal,1.2412
+Fig5b_boundaries_per_molecule,"Oracle Closed (41–98a, n=40)",033_neutral_geom__geom_orca6__geom_117983109_0_1,abs_e0_kcal,3.2078
+Fig5b_boundaries_per_molecule,"Oracle Closed (41–98a, n=40)",034_neutral_geom__geom_orca6__geom_112023213_0_1,abs_e0_kcal,4.051
+Fig5b_boundaries_per_molecule,"Oracle Closed (41–98a, n=40)",036_neutral_spice__spice__SPICE_PubChem_Set_4_Single_Points_Dataset_v1_3_spice_104136464_33_0_1,abs_e0_kcal,1.4951
+Fig5b_boundaries_per_molecule,"Oracle Closed (41–98a, n=40)",037_neutral_spice__spice__SPICE_Amino_Acid_Ligand_v1_0_spice_7DE_MET_1_0_1,abs_e0_kcal,2.7693
+Fig5b_boundaries_per_molecule,"Oracle Closed (41–98a, n=40)",038_neutral_spice__spice__SPICE_PubChem_Set_8_Single_Points_Dataset_v1_0_spice_160862527_10_0_1,abs_e0_kcal,2.8228
+Fig5b_boundaries_per_molecule,"Oracle Closed (41–98a, n=40)",039_neutral_spice__spice__SPICE_PubChem_Set_3_Single_Points_Dataset_v1_3_spice_103957450_7_0_1,abs_e0_kcal,2.0683
+Fig5b_boundaries_per_molecule,"Oracle Closed (41–98a, n=40)",040_neutral_spice__spice__SPICE_PubChem_Set_8_Single_Points_Dataset_v1_0_spice_163342384_0_0_1,abs_e0_kcal,3.6549
+Fig5b_boundaries_per_molecule,"Oracle Closed (41–98a, n=40)",043_neutral_spice__spice__SPICE_PubChem_Set_6_Single_Points_Dataset_v1_3_spice_252089383_23_0_1,abs_e0_kcal,1.2443
+Fig5b_boundaries_per_molecule,"Oracle Closed (41–98a, n=40)",044_neutral_spice__spice__SPICE_PubChem_Set_1_Single_Points_Dataset_v1_3_spice_135160596_41_0_1,abs_e0_kcal,3.4376
+Fig5b_boundaries_per_molecule,"Oracle Closed (41–98a, n=40)",046_neutral_orbnet__orbnet_denali__orbnet_CHEMBL1096660_conformers_90441d171066f39752f9774a1d9ab6495fe290c20561aea1d3b698377965c1da_1984337_0_1,abs_e0_kcal,1.8267
+Fig5b_boundaries_per_molecule,"Oracle Closed (41–98a, n=40)",048_neutral_orbnet__orbnet_denali__orbnet_CHEMBL2429979_conformers_0ae22530e7e0288bb126576909cca25ebe4ea8eff1514df8f117e3cd78af29f1_2220424_0_1,abs_e0_kcal,1.4539
+Fig5b_boundaries_per_molecule,"Oracle Closed (41–98a, n=40)",051_neutral_orbnet__orbnet_denali__orbnet_CHEMBL1209900_conformers_f2b531e23ede1a3dd2b17d5fd3e6fa63c0b98352ea1c2ae4aba60f317e1f4500_694774_0_1,abs_e0_kcal,3.451
+Fig5b_boundaries_per_molecule,"Oracle Closed (41–98a, n=40)",053_neutral_orbnet__orbnet_denali__orbnet_CHEMBL3260322_conformers_fadda54283e4bcd7991b7db7c5a44cf54239cf8209c0543ca8e93b19452c6fdb_591819_0_1,abs_e0_kcal,2.6342
+Fig5b_boundaries_per_molecule,"Oracle Closed (41–98a, n=40)",054_neutral_orbnet__orbnet_denali__orbnet_saltcomplex_69867_CHEMBL419357_Sulphide_3bc87d8cda71172f6cd7a92146cf3a37255f550d7f9c6ecc02de5d3da413df03_1280391_0_1,abs_e0_kcal,962.8361
+Fig5b_boundaries_per_molecule,"Oracle Closed (41–98a, n=40)",055_neutral_orbnet__orbnet_denali__orbnet_CHEMBL4228217_conformers_862c9bb685ce9245fc58cc559615458db6ad251e1e6b91f50aa05fc2eb8a52e7_1326479_0_1,abs_e0_kcal,2.0749
+Fig5b_boundaries_per_molecule,"Oracle Closed (41–98a, n=40)",161_extra_geom__geom_orca6__geom_104897370_0_1,abs_e0_kcal,3.688
+Fig5b_boundaries_per_molecule,"Oracle Closed (41–98a, n=40)",162_extra_geom__geom_orca6__geom_91777418_0_1,abs_e0_kcal,2.8438
+Fig5b_boundaries_per_molecule,"Oracle Closed (41–98a, n=40)",163_extra_geom__geom_orca6__geom_95009863_0_1,abs_e0_kcal,1.7652
+Fig5b_boundaries_per_molecule,"Oracle Closed (41–98a, n=40)",164_extra_geom__geom_orca6__geom_91441162_0_1,abs_e0_kcal,2.5861
+Fig5b_boundaries_per_molecule,"Oracle Closed (41–98a, n=40)",167_extra_geom__geom_orca6__geom_136743402_0_1,abs_e0_kcal,4.9127
+Fig5b_boundaries_per_molecule,"Oracle Closed (41–98a, n=40)",168_extra_geom__geom_orca6__geom_103324651_0_1,abs_e0_kcal,1.8065
+Fig5b_boundaries_per_molecule,"Oracle Closed (41–98a, n=40)",169_extra_geom__geom_orca6__geom_91591677_0_1,abs_e0_kcal,2.925
+Fig5b_boundaries_per_molecule,"Oracle Anions (q=−1, n=7)",070_ion_neg__pmechdb__pmechdb_56186_step12_-1_1,abs_e0_kcal,3.3374
+Fig5b_boundaries_per_molecule,"Oracle Anions (q=−1, n=7)",071_ion_neg__orbnet_denali__orbnet_qm7b_006116_-1_a018896d8afab2087825336d7a5e40f57651446df1ef9660c3fe878205aa990c_283213_-1_1,abs_e0_kcal,1.6079
+Fig5b_boundaries_per_molecule,"Oracle Anions (q=−1, n=7)",072_ion_neg__pmechdb__pmechdb_43205_step8_-1_1,abs_e0_kcal,146.386
+Fig5b_boundaries_per_molecule,"Oracle Anions (q=−1, n=7)",073_ion_neg__pmechdb__pmechdb_38953_step3_-1_1,abs_e0_kcal,324.777
+Fig5b_boundaries_per_molecule,"Oracle Anions (q=−1, n=7)",074_ion_neg__spice__SPICE_DES370K_Single_Points_Dataset_v1_0_spice_o_f-_1223_-1_1,abs_e0_kcal,6.0518
+Fig5b_boundaries_per_molecule,"Oracle Anions (q=−1, n=7)",076_ion_neg__pmechdb__pmechdb_58398_step3_-1_1,abs_e0_kcal,358.955
+Fig5b_boundaries_per_molecule,"Oracle Anions (q=−1, n=7)",077_ion_neg__pmechdb__pmechdb_90374_step5_-1_1,abs_e0_kcal,2.0221
+Fig5b_boundaries_per_molecule,"OMol25 OOD BS (5–23a, n=13)",111_reactive_ms0_rmech__rmechdb__rmechdb_4425_step16_0_1,abs_e0_kcal,46.1565
+Fig5b_boundaries_per_molecule,"OMol25 OOD BS (5–23a, n=13)",112_reactive_ms0_rmech__rmechdb__rmechdb_5408_step16_0_1,abs_e0_kcal,38.7967
+Fig5b_boundaries_per_molecule,"OMol25 OOD BS (5–23a, n=13)",116_reactive_ms0_rmech__rmechdb__rmechdb_3443_step5_0_1,abs_e0_kcal,11.7088
+Fig5b_boundaries_per_molecule,"OMol25 OOD BS (5–23a, n=13)",117_reactive_ms0_rmech__rmechdb__rmechdb_4462_step1_0_1,abs_e0_kcal,59.2136
+Fig5b_boundaries_per_molecule,"OMol25 OOD BS (5–23a, n=13)",123_reactive_ms0_rmech__rmechdb__rmechdb_3898_step0_0_1,abs_e0_kcal,74.0206
+Fig5b_boundaries_per_molecule,"OMol25 OOD BS (5–23a, n=13)",125_reactive_ms0_rmech__rmechdb__rmechdb_787_step3_0_1,abs_e0_kcal,7.7055
+Fig5b_boundaries_per_molecule,"OMol25 OOD BS (5–23a, n=13)",126_reactive_ms0_rmech__rmechdb__rmechdb_1658_step2_0_1,abs_e0_kcal,9.8501
+Fig5b_boundaries_per_molecule,"OMol25 OOD BS (5–23a, n=13)",127_reactive_ms0_rmech__rmechdb__rmechdb_3608_step1_0_1,abs_e0_kcal,151.7898
+Fig5b_boundaries_per_molecule,"OMol25 OOD BS (5–23a, n=13)",128_reactive_ms0_rmech__rmechdb__rmechdb_3591_step0_0_1,abs_e0_kcal,18.8123
+Fig5b_boundaries_per_molecule,"OMol25 OOD BS (5–23a, n=13)",129_reactive_ms0_rmech__rmechdb__rmechdb_4461_step18_0_1,abs_e0_kcal,17.6537
+Fig5b_boundaries_per_molecule,"OMol25 OOD BS (5–23a, n=13)",130_reactive_ms0_rmech__rmechdb__rmechdb_3163_step13_0_1,abs_e0_kcal,110.418
+Fig5b_boundaries_per_molecule,"OMol25 OOD BS (5–23a, n=13)",131_reactive_ms0_rgd__rgd_uks__MR_671597_1_8_0_1,abs_e0_kcal,10.1306
+Fig5b_boundaries_per_molecule,"OMol25 OOD BS (5–23a, n=13)",138_reactive_ms0_rgd__rgd_uks__MR_584943_0_8_0_1,abs_e0_kcal,23.7551
+Fig5b_boundaries_per_molecule,"OMol25 OOD Neutral (45–120a, n=34)",002_neutral_pdb__pdb_fragments_300K__3tv5_BBS01_state0_-1_1_102985891_ligstate0_0_1,abs_e0_kcal,3794.4656
+Fig5b_boundaries_per_molecule,"OMol25 OOD Neutral (45–120a, n=34)",004_neutral_pdb__pdb_fragments_300K__2b36_EBS01_state0_0_1_ZINC000333250794_ligstate0_0_1,abs_e0_kcal,137.3159
+Fig5b_boundaries_per_molecule,"OMol25 OOD Neutral (45–120a, n=34)",005_neutral_pdb__pdb_fragments_300K__4pl0_ABS03_state0_-4_1_107340378_ligstate0_0_1,abs_e0_kcal,159.9096
+Fig5b_boundaries_per_molecule,"OMol25 OOD Neutral (45–120a, n=34)",007_neutral_pdb__pdb_fragments_300K__1dbj_HBS01_state0_0_1_88437259_ligstate0_0_1,abs_e0_kcal,97.0099
+Fig5b_boundaries_per_molecule,"OMol25 OOD Neutral (45–120a, n=34)",010_neutral_pdb__pdb_fragments_300K__2xog_BBS01_state0_0_1_ZINC000994636088_ligstate1_0_1,abs_e0_kcal,81.9102
+Fig5b_boundaries_per_molecule,"OMol25 OOD Neutral (45–120a, n=34)",012_neutral_pdb__pdb_fragments_300K__2j0d_ABS02_state0_0_1_ZINC001188191861_ligstate1_0_1,abs_e0_kcal,163.4749
+Fig5b_boundaries_per_molecule,"OMol25 OOD Neutral (45–120a, n=34)",014_neutral_pdb__pdb_fragments_300K__3kmr_ABS02_state0_-1_1_ZINC000016225303_ligstate1_0_1,abs_e0_kcal,89.6108
+Fig5b_boundaries_per_molecule,"OMol25 OOD Neutral (45–120a, n=34)",015_neutral_pdb__pdb_fragments_300K__2xke_ABS01_state0_-1_1_CHEMBL1802143_ligstate2_0_1,abs_e0_kcal,90.5533
+Fig5b_boundaries_per_molecule,"OMol25 OOD Neutral (45–120a, n=34)",016_neutral_geom__geom_orca6__geom_108191660_0_1,abs_e0_kcal,142.3706
+Fig5b_boundaries_per_molecule,"OMol25 OOD Neutral (45–120a, n=34)",018_neutral_geom__geom_orca6__geom_103033755_0_1,abs_e0_kcal,234.7958
+Fig5b_boundaries_per_molecule,"OMol25 OOD Neutral (45–120a, n=34)",019_neutral_geom__geom_orca6__geom_96180035_0_1,abs_e0_kcal,55.5949
+Fig5b_boundaries_per_molecule,"OMol25 OOD Neutral (45–120a, n=34)",022_neutral_geom__geom_orca6__geom_116928586_0_1,abs_e0_kcal,101.1908
+Fig5b_boundaries_per_molecule,"OMol25 OOD Neutral (45–120a, n=34)",023_neutral_geom__geom_orca6__geom_109484467_0_1,abs_e0_kcal,120.3316
+Fig5b_boundaries_per_molecule,"OMol25 OOD Neutral (45–120a, n=34)",024_neutral_geom__geom_orca6__geom_111801746_0_1,abs_e0_kcal,80.019
+Fig5b_boundaries_per_molecule,"OMol25 OOD Neutral (45–120a, n=34)",025_neutral_geom__geom_orca6__geom_104648509_0_1,abs_e0_kcal,39.6796
+Fig5b_boundaries_per_molecule,"OMol25 OOD Neutral (45–120a, n=34)",026_neutral_geom__geom_orca6__geom_107736722_0_1,abs_e0_kcal,87.0867
+Fig5b_boundaries_per_molecule,"OMol25 OOD Neutral (45–120a, n=34)",027_neutral_geom__geom_orca6__geom_106417051_0_1,abs_e0_kcal,35.2831
+Fig5b_boundaries_per_molecule,"OMol25 OOD Neutral (45–120a, n=34)",028_neutral_geom__geom_orca6__geom_102631921_0_1,abs_e0_kcal,185.6771
+Fig5b_boundaries_per_molecule,"OMol25 OOD Neutral (45–120a, n=34)",029_neutral_geom__geom_orca6__geom_109853927_0_1,abs_e0_kcal,109.7084
+Fig5b_boundaries_per_molecule,"OMol25 OOD Neutral (45–120a, n=34)",030_neutral_geom__geom_orca6__geom_91291226_0_1,abs_e0_kcal,52.1715
+Fig5b_boundaries_per_molecule,"OMol25 OOD Neutral (45–120a, n=34)",031_neutral_geom__geom_orca6__geom_93286184_0_1,abs_e0_kcal,105.913
+Fig5b_boundaries_per_molecule,"OMol25 OOD Neutral (45–120a, n=34)",033_neutral_geom__geom_orca6__geom_117983109_0_1,abs_e0_kcal,98.5068
+Fig5b_boundaries_per_molecule,"OMol25 OOD Neutral (45–120a, n=34)",034_neutral_geom__geom_orca6__geom_112023213_0_1,abs_e0_kcal,69.1381
+Fig5b_boundaries_per_molecule,"OMol25 OOD Neutral (45–120a, n=34)",036_neutral_spice__spice__SPICE_PubChem_Set_4_Single_Points_Dataset_v1_3_spice_104136464_33_0_1,abs_e0_kcal,48.0962
+Fig5b_boundaries_per_molecule,"OMol25 OOD Neutral (45–120a, n=34)",037_neutral_spice__spice__SPICE_Amino_Acid_Ligand_v1_0_spice_7DE_MET_1_0_1,abs_e0_kcal,1220.2735
+Fig5b_boundaries_per_molecule,"OMol25 OOD Neutral (45–120a, n=34)",038_neutral_spice__spice__SPICE_PubChem_Set_8_Single_Points_Dataset_v1_0_spice_160862527_10_0_1,abs_e0_kcal,40.6461
+Fig5b_boundaries_per_molecule,"OMol25 OOD Neutral (45–120a, n=34)",039_neutral_spice__spice__SPICE_PubChem_Set_3_Single_Points_Dataset_v1_3_spice_103957450_7_0_1,abs_e0_kcal,66.3805
+Fig5b_boundaries_per_molecule,"OMol25 OOD Neutral (45–120a, n=34)",044_neutral_spice__spice__SPICE_PubChem_Set_1_Single_Points_Dataset_v1_3_spice_135160596_41_0_1,abs_e0_kcal,985.8961
+Fig5b_boundaries_per_molecule,"OMol25 OOD Neutral (45–120a, n=34)",046_neutral_orbnet__orbnet_denali__orbnet_CHEMBL1096660_conformers_90441d171066f39752f9774a1d9ab6495fe290c20561aea1d3b698377965c1da_1984337_0_1,abs_e0_kcal,109.3442
+Fig5b_boundaries_per_molecule,"OMol25 OOD Neutral (45–120a, n=34)",048_neutral_orbnet__orbnet_denali__orbnet_CHEMBL2429979_conformers_0ae22530e7e0288bb126576909cca25ebe4ea8eff1514df8f117e3cd78af29f1_2220424_0_1,abs_e0_kcal,58.7672
+Fig5b_boundaries_per_molecule,"OMol25 OOD Neutral (45–120a, n=34)",051_neutral_orbnet__orbnet_denali__orbnet_CHEMBL1209900_conformers_f2b531e23ede1a3dd2b17d5fd3e6fa63c0b98352ea1c2ae4aba60f317e1f4500_694774_0_1,abs_e0_kcal,145.0239
+Fig5b_boundaries_per_molecule,"OMol25 OOD Neutral (45–120a, n=34)",053_neutral_orbnet__orbnet_denali__orbnet_CHEMBL3260322_conformers_fadda54283e4bcd7991b7db7c5a44cf54239cf8209c0543ca8e93b19452c6fdb_591819_0_1,abs_e0_kcal,132.1186
+Fig5b_boundaries_per_molecule,"OMol25 OOD Neutral (45–120a, n=34)",054_neutral_orbnet__orbnet_denali__orbnet_saltcomplex_69867_CHEMBL419357_Sulphide_3bc87d8cda71172f6cd7a92146cf3a37255f550d7f9c6ecc02de5d3da413df03_1280391_0_1,abs_e0_kcal,2387.9581
+Fig5b_boundaries_per_molecule,"OMol25 OOD Neutral (45–120a, n=34)",055_neutral_orbnet__orbnet_denali__orbnet_CHEMBL4228217_conformers_862c9bb685ce9245fc58cc559615458db6ad251e1e6b91f50aa05fc2eb8a52e7_1326479_0_1,abs_e0_kcal,47.7433
+Fig5b_boundaries_per_molecule,"OMol25 OOD Charged (47–66a, n=6)",056_ion_pos__pmechdb__pmechdb_67039_step4_1_1,abs_e0_kcal,63.4016
+Fig5b_boundaries_per_molecule,"OMol25 OOD Charged (47–66a, n=6)",057_ion_pos__pmechdb__pmechdb_75769_step5_1_1,abs_e0_kcal,193.6933
+Fig5b_boundaries_per_molecule,"OMol25 OOD Charged (47–66a, n=6)",058_ion_pos__pmechdb__pmechdb_6637_step3_1_1,abs_e0_kcal,86.1883
+Fig5b_boundaries_per_molecule,"OMol25 OOD Charged (47–66a, n=6)",059_ion_pos__pmechdb__pmechdb_66987_step12_1_1,abs_e0_kcal,122.133
+Fig5b_boundaries_per_molecule,"OMol25 OOD Charged (47–66a, n=6)",060_ion_pos__pmechdb__pmechdb_90563_step9_1_1,abs_e0_kcal,243.0794
+Fig5b_boundaries_per_molecule,"OMol25 OOD Charged (47–66a, n=6)",062_ion_pos__pmechdb__pmechdb_42110_step0_1_1,abs_e0_kcal,319.0448
+Fig5b_boundaries_per_molecule,"Oracle Cations (q=+1, n=13)",056_ion_pos__pmechdb__pmechdb_67039_step4_1_1,abs_e0_kcal,5.3041
+Fig5b_boundaries_per_molecule,"Oracle Cations (q=+1, n=13)",057_ion_pos__pmechdb__pmechdb_75769_step5_1_1,abs_e0_kcal,3.0133
+Fig5b_boundaries_per_molecule,"Oracle Cations (q=+1, n=13)",058_ion_pos__pmechdb__pmechdb_6637_step3_1_1,abs_e0_kcal,412.5513
+Fig5b_boundaries_per_molecule,"Oracle Cations (q=+1, n=13)",059_ion_pos__pmechdb__pmechdb_66987_step12_1_1,abs_e0_kcal,500.2086
+Fig5b_boundaries_per_molecule,"Oracle Cations (q=+1, n=13)",060_ion_pos__pmechdb__pmechdb_90563_step9_1_1,abs_e0_kcal,145.4033
+Fig5b_boundaries_per_molecule,"Oracle Cations (q=+1, n=13)",061_ion_pos__pmechdb__pmechdb_51280_step1_1_1,abs_e0_kcal,456.8203
+Fig5b_boundaries_per_molecule,"Oracle Cations (q=+1, n=13)",062_ion_pos__pmechdb__pmechdb_42110_step0_1_1,abs_e0_kcal,400.7609
+Fig5b_boundaries_per_molecule,"Oracle Cations (q=+1, n=13)",063_ion_pos__pmechdb__pmechdb_87994_step6_1_1,abs_e0_kcal,197.9443
+Fig5b_boundaries_per_molecule,"Oracle Cations (q=+1, n=13)",064_ion_pos__pmechdb__pmechdb_2026_step6_1_1,abs_e0_kcal,2.2282
+Fig5b_boundaries_per_molecule,"Oracle Cations (q=+1, n=13)",065_ion_pos__pmechdb__pmechdb_12800_step7_1_1,abs_e0_kcal,1.1429
+Fig5b_boundaries_per_molecule,"Oracle Cations (q=+1, n=13)",066_ion_pos__pmechdb__pmechdb_72777_step4_1_1,abs_e0_kcal,544.2942
+Fig5b_boundaries_per_molecule,"Oracle Cations (q=+1, n=13)",067_ion_pos__pmechdb__pmechdb_93093_step0_1_1,abs_e0_kcal,283.3946
+Fig5b_boundaries_per_molecule,"Oracle Cations (q=+1, n=13)",068_ion_pos__pmechdb__pmechdb_44130_step2_1_1,abs_e0_kcal,442.3753
+Fig5b_boundaries_per_molecule,3d Metals ROST61 (RSH vs +K_atom),ROST61_m72,abs_e0_RSH_kcal,283.9864
+Fig5b_boundaries_per_molecule,3d Metals ROST61 (RSH vs +K_atom),ROST61_m53,abs_e0_RSH_kcal,186.1351
+Fig5b_boundaries_per_molecule,3d Metals ROST61 (RSH vs +K_atom),ROST61_m72,abs_e0_plus_K_atom_kcal,96.3885
+Fig5b_boundaries_per_molecule,3d Metals ROST61 (RSH vs +K_atom),ROST61_m53,abs_e0_plus_K_atom_kcal,229.7224

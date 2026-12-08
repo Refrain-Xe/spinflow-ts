@@ -1,0 +1,131 @@
+panel,label,metric,value
+Fig2a_prevalence,"Transition1x (n=10,073)",DFT BS / unstable,"17.05% [16.32, 17.79] (1717/10073)"
+Fig2a_prevalence,RGD1-Clean-500 (n=500),DFT BS / unstable,"33.80% [29.79, 38.06] (169/500)"
+Fig2a_prevalence,"RGD1-177k Clean (n=155,124)",NN-flagged,"29.25% [29.02, 29.47] (45367/155124)"
+Fig2a_prevalence,"OMol25 Clean (M_S=0, n=1,905)",NN-flagged,"16.22% [14.63, 17.94] (309/1905)"
+Fig2a_prevalence,"Transition1x (n=10,073)",>1 kcal/mol,"11.06% [10.46, 11.69] (1114/10073)"
+Fig2a_prevalence,RGD1-Clean-500 (n=500),>1 kcal/mol,"23.80% [20.28, 27.72] (119/500)"
+Fig2a_prevalence,"Transition1x (n=10,073)",>5 kcal/mol,"5.02% [4.61, 5.47] (506/10073)"
+Fig2a_prevalence,RGD1-Clean-500 (n=500),>5 kcal/mol,"16.40% [13.41, 19.90] (82/500)"
+Fig2b_cross_func,wB97X-D SVP,barrier_err_kcal,32.262
+Fig2b_cross_func,wB97X-D SVP,barrier_err_kcal,30.049
+Fig2b_cross_func,wB97X-D SVP,barrier_err_kcal,25.67
+Fig2b_cross_func,wB97X-D SVP,barrier_err_kcal,24.632
+Fig2b_cross_func,wB97X-D SVP,barrier_err_kcal,24.595
+Fig2b_cross_func,wB97X-D SVP,barrier_err_kcal,24.34
+Fig2b_cross_func,wB97X-D SVP,barrier_err_kcal,24.126
+Fig2b_cross_func,wB97X-D SVP,barrier_err_kcal,23.416
+Fig2b_cross_func,wB97X-D SVP,barrier_err_kcal,23.403
+Fig2b_cross_func,wB97X-D SVP,barrier_err_kcal,23.211
+Fig2b_cross_func,wB97X-D SVP,barrier_err_kcal,21.17
+Fig2b_cross_func,wB97X-D SVP,barrier_err_kcal,20.992
+Fig2b_cross_func,wB97X-D SVP,barrier_err_kcal,20.678
+Fig2b_cross_func,wB97X-D SVP,barrier_err_kcal,20.608
+Fig2b_cross_func,wB97X-D SVP,barrier_err_kcal,20.443
+Fig2b_cross_func,wB97X-D SVP,barrier_err_kcal,20.292
+Fig2b_cross_func,wB97X-D SVP,barrier_err_kcal,20.014
+Fig2b_cross_func,wB97X-D SVP,barrier_err_kcal,19.754
+Fig2b_cross_func,wB97X-D SVP,barrier_err_kcal,19.667
+Fig2b_cross_func,wB97X-D SVP,barrier_err_kcal,19.607
+Fig2b_cross_func,wB97X-D SVP,barrier_err_kcal,19.216
+Fig2b_cross_func,wB97X-D SVP,barrier_err_kcal,19.033
+Fig2b_cross_func,wB97X-D SVP,barrier_err_kcal,18.744
+Fig2b_cross_func,wB97X-D SVP,barrier_err_kcal,18.711
+Fig2b_cross_func,wB97X-D SVP,barrier_err_kcal,30.181
+Fig2b_cross_func,wB97X-D SVP,barrier_err_kcal,20.716
+Fig2b_cross_func,wB97X-D SVP,barrier_err_kcal,18.426
+Fig2b_cross_func,wB97X-D SVP,barrier_err_kcal,17.481
+Fig2b_cross_func,wB97X-D SVP,barrier_err_kcal,17.405
+Fig2b_cross_func,wB97X-D SVP,barrier_err_kcal,16.954
+Fig2b_cross_func,wB97M-V TZVPD,barrier_err_kcal,31.716
+Fig2b_cross_func,wB97M-V TZVPD,barrier_err_kcal,28.256
+Fig2b_cross_func,wB97M-V TZVPD,barrier_err_kcal,25.947
+Fig2b_cross_func,wB97M-V TZVPD,barrier_err_kcal,23.33
+Fig2b_cross_func,wB97M-V TZVPD,barrier_err_kcal,23.167
+Fig2b_cross_func,wB97M-V TZVPD,barrier_err_kcal,23.364
+Fig2b_cross_func,wB97M-V TZVPD,barrier_err_kcal,22.137
+Fig2b_cross_func,wB97M-V TZVPD,barrier_err_kcal,22.575
+Fig2b_cross_func,wB97M-V TZVPD,barrier_err_kcal,21.977
+Fig2b_cross_func,wB97M-V TZVPD,barrier_err_kcal,23.902
+Fig2b_cross_func,wB97M-V TZVPD,barrier_err_kcal,20.002
+Fig2b_cross_func,wB97M-V TZVPD,barrier_err_kcal,18.284
+Fig2b_cross_func,wB97M-V TZVPD,barrier_err_kcal,19.05
+Fig2b_cross_func,wB97M-V TZVPD,barrier_err_kcal,20.188
+Fig2b_cross_func,wB97M-V TZVPD,barrier_err_kcal,19.396
+Fig2b_cross_func,wB97M-V TZVPD,barrier_err_kcal,18.674
+Fig2b_cross_func,wB97M-V TZVPD,barrier_err_kcal,18.235
+Fig2b_cross_func,wB97M-V TZVPD,barrier_err_kcal,20.286
+Fig2b_cross_func,wB97M-V TZVPD,barrier_err_kcal,19.64
+Fig2b_cross_func,wB97M-V TZVPD,barrier_err_kcal,17.443
+Fig2b_cross_func,wB97M-V TZVPD,barrier_err_kcal,20.001
+Fig2b_cross_func,wB97M-V TZVPD,barrier_err_kcal,17.93
+Fig2b_cross_func,wB97M-V TZVPD,barrier_err_kcal,17.022
+Fig2b_cross_func,wB97M-V TZVPD,barrier_err_kcal,18.451
+Fig2b_cross_func,wB97M-V TZVPD,barrier_err_kcal,28.928
+Fig2b_cross_func,wB97M-V TZVPD,barrier_err_kcal,20.507
+Fig2b_cross_func,wB97M-V TZVPD,barrier_err_kcal,17.264
+Fig2b_cross_func,wB97M-V TZVPD,barrier_err_kcal,16.933
+Fig2b_cross_func,wB97M-V TZVPD,barrier_err_kcal,17.351
+Fig2b_cross_func,wB97M-V TZVPD,barrier_err_kcal,13.985
+Fig2b_cross_func,B3LYP TZVP,barrier_err_kcal,15.492
+Fig2b_cross_func,B3LYP TZVP,barrier_err_kcal,21.076
+Fig2b_cross_func,B3LYP TZVP,barrier_err_kcal,14.55
+Fig2b_cross_func,B3LYP TZVP,barrier_err_kcal,10.57
+Fig2b_cross_func,B3LYP TZVP,barrier_err_kcal,10.649
+Fig2b_cross_func,B3LYP TZVP,barrier_err_kcal,10.818
+Fig2b_cross_func,B3LYP TZVP,barrier_err_kcal,11.266
+Fig2b_cross_func,B3LYP TZVP,barrier_err_kcal,13.129
+Fig2b_cross_func,B3LYP TZVP,barrier_err_kcal,15.995
+Fig2b_cross_func,B3LYP TZVP,barrier_err_kcal,0.0
+Fig2b_cross_func,B3LYP TZVP,barrier_err_kcal,8.656
+Fig2b_cross_func,B3LYP TZVP,barrier_err_kcal,9.431
+Fig2b_cross_func,B3LYP TZVP,barrier_err_kcal,8.524
+Fig2b_cross_func,B3LYP TZVP,barrier_err_kcal,7.823
+Fig2b_cross_func,B3LYP TZVP,barrier_err_kcal,8.264
+Fig2b_cross_func,B3LYP TZVP,barrier_err_kcal,8.8
+Fig2b_cross_func,B3LYP TZVP,barrier_err_kcal,7.888
+Fig2b_cross_func,B3LYP TZVP,barrier_err_kcal,10.021
+Fig2b_cross_func,B3LYP TZVP,barrier_err_kcal,9.679
+Fig2b_cross_func,B3LYP TZVP,barrier_err_kcal,10.517
+Fig2b_cross_func,B3LYP TZVP,barrier_err_kcal,12.622
+Fig2b_cross_func,B3LYP TZVP,barrier_err_kcal,7.357
+Fig2b_cross_func,B3LYP TZVP,barrier_err_kcal,8.143
+Fig2b_cross_func,B3LYP TZVP,barrier_err_kcal,6.899
+Fig2b_cross_func,B3LYP TZVP,barrier_err_kcal,14.131
+Fig2b_cross_func,B3LYP TZVP,barrier_err_kcal,11.855
+Fig2b_cross_func,B3LYP TZVP,barrier_err_kcal,10.17
+Fig2b_cross_func,B3LYP TZVP,barrier_err_kcal,7.026
+Fig2b_cross_func,B3LYP TZVP,barrier_err_kcal,10.658
+Fig2b_cross_func,B3LYP TZVP,barrier_err_kcal,6.757
+Fig2b_cross_func,RCCSD− UCCSD,barrier_err_kcal,18.609
+Fig2b_cross_func,RCCSD− UCCSD,barrier_err_kcal,19.434
+Fig2b_cross_func,RCCSD− UCCSD,barrier_err_kcal,18.198
+Fig2b_cross_func,RCCSD− UCCSD,barrier_err_kcal,23.833
+Fig2b_cross_func,RCCSD− UCCSD,barrier_err_kcal,19.551
+Fig2b_cross_func,UKS Sella Adiab (n=4),barrier_err_kcal,28.503
+Fig2b_cross_func,UKS Sella Adiab (n=4),barrier_err_kcal,29.923
+Fig2b_cross_func,UKS Sella Adiab (n=4),barrier_err_kcal,36.566
+Fig2b_cross_func,UKS Sella Adiab (n=4),barrier_err_kcal,38.382
+Fig2c_omol25_11,ANI 023-5264,E_ORCA_minus_E_BSUKS_kcal,42.8867
+Fig2c_omol25_11,ANI 007-143824,E_ORCA_minus_E_BSUKS_kcal,25.0675
+Fig2c_omol25_11,pMech 11211-step0,E_ORCA_minus_E_BSUKS_kcal,13.8143
+Fig2c_omol25_11,ANI 007-190983,E_ORCA_minus_E_BSUKS_kcal,12.4239
+Fig2c_omol25_11,ANI 008-175388,E_ORCA_minus_E_BSUKS_kcal,10.9154
+Fig2c_omol25_11,ANI 006-123127,E_ORCA_minus_E_BSUKS_kcal,9.4442
+Fig2c_omol25_11,ANI 018-397508,E_ORCA_minus_E_BSUKS_kcal,8.7746
+Fig2c_omol25_11,ANI 013-482297,E_ORCA_minus_E_BSUKS_kcal,8.7627
+Fig2c_omol25_11,pMech 32705-step39,E_ORCA_minus_E_BSUKS_kcal,7.6904
+Fig2c_omol25_11,rMech 3967-step9,E_ORCA_minus_E_BSUKS_kcal,2.6466
+Fig2c_omol25_11,ANI 013-557348,E_ORCA_minus_E_BSUKS_kcal,1.6761
+Fig2d_downstream_mlip,RGD1 Severe CV (n=77),MLIP-RKS,10.96+/-0.12
+Fig2d_downstream_mlip,RGD1 Severe CV (n=77),MLIP-SpinFlow,6.32+/-0.15
+Fig2d_downstream_mlip,RGD1 Severe CV (n=77),MLIP-Oracle,6.22+/-0.35
+Fig2d_downstream_mlip,Test-287 Sev. >5 (n=15),MLIP-RKS,9.02+/-1.40
+Fig2d_downstream_mlip,Test-287 Sev. >5 (n=15),MLIP-SpinFlow,7.15+/-0.88
+Fig2d_downstream_mlip,Test-287 Sev. >5 (n=15),MLIP-Oracle,6.55+/-0.15
+Fig2d_downstream_mlip,Test-287 All BS (n=59),MLIP-RKS,5.51+/-0.54
+Fig2d_downstream_mlip,Test-287 All BS (n=59),MLIP-SpinFlow,4.99+/-0.17
+Fig2d_downstream_mlip,Test-287 All BS (n=59),MLIP-Oracle,4.94+/-0.21
+Fig2d_downstream_mlip,Test-287 Closed (n=228),MLIP-RKS,3.73+/-0.10
+Fig2d_downstream_mlip,Test-287 Closed (n=228),MLIP-SpinFlow,3.86+/-0.19
+Fig2d_downstream_mlip,Test-287 Closed (n=228),MLIP-Oracle,3.82+/-0.20

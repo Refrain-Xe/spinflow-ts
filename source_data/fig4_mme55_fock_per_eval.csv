@@ -1,0 +1,58 @@
+panel,method,metric,value
+Fig4a_SVP_n500_V100S,De novo Classic,wall_s,1089.65
+Fig4a_SVP_n500_V100S,SpinFlow De novo,wall_s,939.73
+Fig4a_SVP_n500_V100S,Classic Audit,wall_s,530.16
+Fig4a_SVP_n500_V100S,SpinFlow Audit,wall_s,550.62
+Fig4a_TZVP_n24_9950X_4060,De novo Classic,1br_s / tot_s,2204.72 / 2204.72
+Fig4a_TZVP_n24_9950X_4060,Gate+RKS+Mix,1br_s / tot_s,949.08 / 949.08
+Fig4a_TZVP_n24_9950X_4060,SpinFlow De novo,1br_s / tot_s,814.83 / 1110.90
+Fig4a_TZVP_n24_9950X_4060,Classic Audit,1br_s / tot_s,1553.36 / 1553.36
+Fig4a_TZVP_n24_9950X_4060,SpinFlow Audit,1br_s / tot_s,377.00 / 673.07
+Fig4b_T1x50_Pareto,Prev-density,all50_fock_per_ts / dirad20_bs_pct,252.22 / 0.0%
+Fig4b_T1x50_Pareto,ASPC(4),all50_fock_per_ts / dirad20_bs_pct,257.36 / 0.0%
+Fig4b_T1x50_Pareto,UKS-ASPC(4),all50_fock_per_ts / dirad20_bs_pct,266.30 / 0.0%
+Fig4b_T1x50_Pareto,MINAO,all50_fock_per_ts / dirad20_bs_pct,377.66 / 0.0%
+Fig4b_T1x50_Pareto,CHNO spec. (R/P) + G-Ext,all50_fock_per_ts / dirad20_bs_pct,287.06 / 75.0%
+Fig4b_T1x50_Pareto,Z2-SpinFlow + G-Ext,all50_fock_per_ts / dirad20_bs_pct,317.88 / 70.0%
+Fig4b_T1x50_Pareto,UKS-mix(0)+Prev,all50_fock_per_ts / dirad20_bs_pct,328.78 / 70.0%
+Fig4b_T1x50_Pareto,UKS-mix(cold),all50_fock_per_ts / dirad20_bs_pct,731.20 / 75.0%
+Fig4c_MME55_cluster,MINAO::AAP_ts1,fock_per_eval,11.0
+Fig4c_MME55_cluster,MINAO::AAP_ts3,fock_per_eval,11.0
+Fig4c_MME55_cluster,MINAO::AH_ts2,fock_per_eval,18.0
+Fig4c_MME55_cluster,MINAO::Hc_1_BS_TS1,fock_per_eval,28.172
+Fig4c_MME55_cluster,MINAO::Hc_3_TS1,fock_per_eval,21.5
+Fig4c_MME55_cluster,MINAO::Hc_3_TS2,fock_per_eval,23.167
+Fig4c_MME55_cluster,MINAO::NiSOD_TS4,fock_per_eval,33.727
+Fig4c_MME55_cluster,MINAO::PTE_ts1,fock_per_eval,12.409
+Fig4c_MME55_cluster,MINAO::WFOR_ts1,fock_per_eval,16.923
+Fig4c_MME55_mean,MINAO,mean_fock_per_eval,19.544
+Fig4c_MME55_cluster,Prev::AAP_ts1,fock_per_eval,7.808
+Fig4c_MME55_cluster,Prev::AAP_ts3,fock_per_eval,7.901
+Fig4c_MME55_cluster,Prev::AH_ts2,fock_per_eval,10.923
+Fig4c_MME55_cluster,Prev::Hc_1_BS_TS1,fock_per_eval,32.458
+Fig4c_MME55_cluster,Prev::Hc_3_TS1,fock_per_eval,11.711
+Fig4c_MME55_cluster,Prev::Hc_3_TS2,fock_per_eval,12.75
+Fig4c_MME55_cluster,Prev::NiSOD_TS4,fock_per_eval,16.091
+Fig4c_MME55_cluster,Prev::PTE_ts1,fock_per_eval,8.04
+Fig4c_MME55_cluster,Prev::WFOR_ts1,fock_per_eval,10.308
+Fig4c_MME55_mean,Prev,mean_fock_per_eval,13.11
+Fig4c_MME55_cluster,ASPC(4)::AAP_ts1,fock_per_eval,7.815
+Fig4c_MME55_cluster,ASPC(4)::AAP_ts3,fock_per_eval,7.762
+Fig4c_MME55_cluster,ASPC(4)::AH_ts2,fock_per_eval,12.308
+Fig4c_MME55_cluster,ASPC(4)::Hc_1_BS_TS1,fock_per_eval,82.378
+Fig4c_MME55_cluster,ASPC(4)::Hc_3_TS1,fock_per_eval,11.615
+Fig4c_MME55_cluster,ASPC(4)::Hc_3_TS2,fock_per_eval,13.579
+Fig4c_MME55_cluster,ASPC(4)::NiSOD_TS4,fock_per_eval,18.545
+Fig4c_MME55_cluster,ASPC(4)::PTE_ts1,fock_per_eval,8.0
+Fig4c_MME55_cluster,ASPC(4)::WFOR_ts1,fock_per_eval,11.462
+Fig4c_MME55_mean,ASPC(4),mean_fock_per_eval,19.274
+Fig4c_MME55_cluster,G-Ext::AAP_ts1,fock_per_eval,7.346
+Fig4c_MME55_cluster,G-Ext::AAP_ts3,fock_per_eval,7.129
+Fig4c_MME55_cluster,G-Ext::AH_ts2,fock_per_eval,10.692
+Fig4c_MME55_cluster,G-Ext::Hc_1_BS_TS1,fock_per_eval,11.188
+Fig4c_MME55_cluster,G-Ext::Hc_3_TS1,fock_per_eval,9.104
+Fig4c_MME55_cluster,G-Ext::Hc_3_TS2,fock_per_eval,12.263
+Fig4c_MME55_cluster,G-Ext::NiSOD_TS4,fock_per_eval,16.273
+Fig4c_MME55_cluster,G-Ext::PTE_ts1,fock_per_eval,6.872
+Fig4c_MME55_cluster,G-Ext::WFOR_ts1,fock_per_eval,9.769
+Fig4c_MME55_mean,G-Ext,mean_fock_per_eval,10.071

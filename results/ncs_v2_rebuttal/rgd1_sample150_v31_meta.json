@@ -1,0 +1,9 @@
+{
+  "n_molecules": 150,
+  "gpu_name": "NVIDIA GeForce RTX 4060 Ti",
+  "batch_size": 50,
+  "nn_batch_wall_s": 4.816812477001804,
+  "nn_ms_per_mol_batched": 32.11208318001203,
+  "nn_ms_per_mol_bs1": 832.6587877001051,
+  "n_flagged": 39
+}

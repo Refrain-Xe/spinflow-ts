@@ -1,0 +1,69 @@
+# Unpublished manuscripts, submission archives, and internal working notes
+manuscript/
+docs/
+WRITING_PROMPT_FOR_VERTEX_NEON.md
+stage_pkg/
+logs/
+reproduced_figures/
+
+# Large binary datasets, model weights, volumetric cubes, and archives (hosted on Zenodo)
+data_local/
+*.npz
+*.pt
+*.pth
+*.ckpt
+*.cube
+*.tar.gz
+*.tgz
+*.zip
+*.docx
+*.pdf
+*.parquet
+*.gbw
+
+# Raw transient cluster logs and legacy figure/table drafts
+*.log
+results/a100_*/
+results/v3_jfit_stats/
+results/ncs_v2_rebuttal/raw_logs_and_ckpts/
+results/paper/_archive*/
+results/paper/fig*
+results/paper/table*
+results/paper/extended_data_table*
+results/paper/source_data/
+results/paper/summary_numbers.json
+results/ncs_v2_rebuttal/reference_verification_62.json
+
+# Legacy draft/orchestration scripts and throwaway dry-run helpers
+remote_ref/pyproject.toml
+scripts/harvest_a100_1.sh
+scripts/parse_sella_pilot_log.py
+scripts/run_sprint21_rolling_controller.py
+scripts/build_nature_figures_v4.py
+scripts/build_nature_figures_v5.py
+scripts/build_nature_figures_v6_ncs.py
+scripts/build_nature_figures_v7_nmi.py
+scripts/build_paper_assets_v3_ncs.py
+scripts/build_paper_tables_and_figs.py
+scripts/build_word_manuscripts.py
+scripts/audit_ncs_submission_ready.py
+remote_scripts/README_*.md
+remote_scripts/stub_dryrun_*.py
+remote_scripts/inspect_t1x_*.py
+remote_scripts/validate_*.py
+remote_scripts/verify_t1x_energy.py
+
+# Python / pytest / OS / editor caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+.DS_Store
+._*
+.cloudra/
+
+# Secrets & keys
+*.key
+*.pem
+.env
+.env.*

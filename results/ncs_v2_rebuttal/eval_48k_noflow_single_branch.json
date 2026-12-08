@@ -1,0 +1,2307 @@
+{
+  "n_total": 287,
+  "n_bs_gt": 59,
+  "n_bs_flagged": 0,
+  "n_bs_hit_gs": 0,
+  "bs_recall_pct": 0.0,
+  "false_bs_count": 0,
+  "mean_focks_bs": 0.0,
+  "rows": [
+    {
+      "sid": 98,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 99,
+      "is_bs_gt": true,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 100,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 101,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 102,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 104,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 105,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 106,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 107,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 108,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 109,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 110,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 103,
+      "is_bs_gt": true,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 249,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 250,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 251,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 252,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 253,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 344,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 345,
+      "is_bs_gt": true,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 346,
+      "is_bs_gt": true,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 347,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 892,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 893,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 894,
+      "is_bs_gt": true,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 895,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 896,
+      "is_bs_gt": true,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 1061,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 1062,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 1063,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 1064,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 1065,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 1066,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 1083,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 1084,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 1085,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 1086,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 1087,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 1088,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 1089,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 1090,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 1091,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 1092,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 1093,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 1094,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 1143,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 1144,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 1145,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 1095,
+      "is_bs_gt": true,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 1146,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 1147,
+      "is_bs_gt": true,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 1148,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 1149,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 1150,
+      "is_bs_gt": true,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 1151,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 1152,
+      "is_bs_gt": true,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 1154,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 1155,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 1156,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 1157,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 1153,
+      "is_bs_gt": true,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 1158,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 1274,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 1275,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 1276,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 1277,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 1278,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 1279,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 1280,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 1281,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 1282,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 1285,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 1283,
+      "is_bs_gt": true,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 1284,
+      "is_bs_gt": true,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 1286,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 1287,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 1317,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 1318,
+      "is_bs_gt": true,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 1319,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 1320,
+      "is_bs_gt": true,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 1321,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 1322,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 1784,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 1785,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 1786,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 1787,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 1788,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 1789,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 1790,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 1791,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 1792,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 1825,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 1826,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 1827,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 1828,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 1883,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 1829,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 1830,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 1961,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 1962,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 2548,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 2549,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 2550,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 2551,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 2552,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 2553,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 2554,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 2555,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 2556,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 2557,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 3101,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 3102,
+      "is_bs_gt": true,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 3103,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 3104,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 3105,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 3106,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 3109,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 3682,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 3683,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 3684,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 3107,
+      "is_bs_gt": true,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 3108,
+      "is_bs_gt": true,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 3685,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 4002,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 4003,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 4004,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 4005,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 4060,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 4061,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 4062,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 4063,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 4103,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 4104,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 4105,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 4106,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 4107,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 4108,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 4109,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 4110,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 4111,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 4112,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 4114,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 4115,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 4116,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 4113,
+      "is_bs_gt": true,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 4117,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 4118,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 4119,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 4120,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 4121,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 4122,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 4124,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 4439,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 4440,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 4441,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 4442,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 4123,
+      "is_bs_gt": true,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 4497,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 4498,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 4499,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 4500,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 4511,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 4512,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 4513,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 4514,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 4515,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 4516,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 4517,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 4518,
+      "is_bs_gt": true,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 4519,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 4520,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 4521,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 4522,
+      "is_bs_gt": true,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 4523,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 5687,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 5688,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 5690,
+      "is_bs_gt": true,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 5691,
+      "is_bs_gt": true,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 5692,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 5694,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 5689,
+      "is_bs_gt": true,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 5693,
+      "is_bs_gt": true,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 5695,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 5696,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 5697,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 5967,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 5968,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 5969,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 5970,
+      "is_bs_gt": true,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 6187,
+      "is_bs_gt": true,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 6188,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 6189,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 6190,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 6191,
+      "is_bs_gt": true,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 6192,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 6193,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 6194,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 6195,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 6196,
+      "is_bs_gt": true,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 6197,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 6198,
+      "is_bs_gt": true,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 7059,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 7060,
+      "is_bs_gt": true,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 7061,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 7062,
+      "is_bs_gt": true,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 7063,
+      "is_bs_gt": true,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 7064,
+      "is_bs_gt": true,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 7475,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 7476,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 7477,
+      "is_bs_gt": true,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 7478,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 7547,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 7548,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 7549,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 7550,
+      "is_bs_gt": true,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 7939,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 7936,
+      "is_bs_gt": true,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 7937,
+      "is_bs_gt": true,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 7938,
+      "is_bs_gt": true,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 7940,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 7941,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 7942,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 7943,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 7944,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 7945,
+      "is_bs_gt": true,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 7946,
+      "is_bs_gt": true,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 7947,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 7950,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 7948,
+      "is_bs_gt": true,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 7949,
+      "is_bs_gt": true,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 7951,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 7952,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 7953,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 7954,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 7955,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 7958,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 7959,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 7960,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 7961,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 8548,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 7956,
+      "is_bs_gt": true,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 7957,
+      "is_bs_gt": true,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 8549,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 8550,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 8551,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 8825,
+      "is_bs_gt": true,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 8826,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 8827,
+      "is_bs_gt": true,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 8828,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 8829,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 8830,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 8833,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 8831,
+      "is_bs_gt": true,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 8832,
+      "is_bs_gt": true,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 8834,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 8835,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 8836,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 8837,
+      "is_bs_gt": true,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 8838,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 8839,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 8840,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 8841,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 8842,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 8843,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 8844,
+      "is_bs_gt": true,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 8884,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 8885,
+      "is_bs_gt": true,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 8946,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 8967,
+      "is_bs_gt": true,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 9058,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 9059,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 9060,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 9079,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 9080,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 9082,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 9083,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 9246,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 9303,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 9592,
+      "is_bs_gt": true,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 9593,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 9661,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 9662,
+      "is_bs_gt": true,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 9663,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 9925,
+      "is_bs_gt": false,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 10005,
+      "is_bs_gt": true,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 10053,
+      "is_bs_gt": true,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    },
+    {
+      "sid": 10054,
+      "is_bs_gt": true,
+      "flagged": false,
+      "pred_hit_gs": false,
+      "pred_false_bs": false,
+      "focks": 10
+    }
+  ]
+}

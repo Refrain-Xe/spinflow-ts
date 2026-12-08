@@ -1,0 +1,17 @@
+{
+  "n_molecules": 500,
+  "batch_size": 64,
+  "nn_batch_wall_s": 9.484274677932262,
+  "nn_ms_per_mol": 18.968549355864525,
+  "n_flagged": 137,
+  "audit_mode_existing_rks": {
+    "spinflow_nn_plus_flagged_uks_s": 550.6176940873265,
+    "classical_all_stab_plus_unstable_uks_s": 530.1646702773869,
+    "speedup": 0.9628544014666266
+  },
+  "denovo_mode_equal_output_500_energies": {
+    "spinflow_nn_plus_unflagged_rks_plus_flagged_uks_s": 939.7281605191529,
+    "classical_all_rks_plus_all_stab_plus_unstable_uks_s": 1089.6511349976063,
+    "speedup": 1.159538663176411
+  }
+}

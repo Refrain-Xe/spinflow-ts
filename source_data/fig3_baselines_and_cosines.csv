@@ -1,0 +1,294 @@
+panel,label,index,value
+Fig3a_prop1_eigenvalues,Cutoff (r_c=4.5 a0),0,-0.284434
+Fig3a_prop1_eigenvalues,Cutoff (r_c=4.5 a0),1,-0.010594
+Fig3a_prop1_eigenvalues,Cutoff (r_c=4.5 a0),2,0.09417
+Fig3a_prop1_eigenvalues,Cutoff (r_c=4.5 a0),3,0.100961
+Fig3a_prop1_eigenvalues,Cutoff (r_c=4.5 a0),4,0.101283
+Fig3a_prop1_eigenvalues,Cutoff (r_c=4.5 a0),5,0.112769
+Fig3a_prop1_eigenvalues,Cutoff (r_c=4.5 a0),6,0.11277
+Fig3a_prop1_eigenvalues,Cutoff (r_c=4.5 a0),7,0.11586
+Fig3a_prop1_eigenvalues,Cutoff (r_c=4.5 a0),8,0.117129
+Fig3a_prop1_eigenvalues,Cutoff (r_c=4.5 a0),9,0.118712
+Fig3a_prop1_eigenvalues,Cutoff (r_c=4.5 a0),10,0.121683
+Fig3a_prop1_eigenvalues,Cutoff (r_c=4.5 a0),11,0.209511
+Fig3a_prop1_eigenvalues,Cutoff (r_c=4.5 a0),12,0.210319
+Fig3a_prop1_eigenvalues,Cutoff (r_c=4.5 a0),13,0.23379
+Fig3a_prop1_eigenvalues,Cutoff (r_c=4.5 a0),14,0.249573
+Fig3a_prop1_eigenvalues,Cutoff (r_c=4.5 a0),15,0.262719
+Fig3a_prop1_eigenvalues,Cutoff (r_c=4.5 a0),16,0.292313
+Fig3a_prop1_eigenvalues,Cutoff (r_c=4.5 a0),17,0.306111
+Fig3a_prop1_eigenvalues,Cutoff (r_c=4.5 a0),18,0.383478
+Fig3a_prop1_eigenvalues,Cutoff (r_c=4.5 a0),19,1.062034
+Fig3a_prop1_eigenvalues,Cutoff (r_c=4.5 a0),20,1.062173
+Fig3a_prop1_eigenvalues,Cutoff (r_c=4.5 a0),21,1.612944
+Fig3a_prop1_eigenvalues,Cutoff (r_c=4.5 a0),22,1.788194
+Fig3a_prop1_eigenvalues,Cutoff (r_c=4.5 a0),23,2.707518
+Fig3a_prop1_eigenvalues,M_AT-SPD > 0,0,0.100033
+Fig3a_prop1_eigenvalues,M_AT-SPD > 0,1,0.100365
+Fig3a_prop1_eigenvalues,M_AT-SPD > 0,2,0.100401
+Fig3a_prop1_eigenvalues,M_AT-SPD > 0,3,0.101799
+Fig3a_prop1_eigenvalues,M_AT-SPD > 0,4,0.102284
+Fig3a_prop1_eigenvalues,M_AT-SPD > 0,5,0.102659
+Fig3a_prop1_eigenvalues,M_AT-SPD > 0,6,0.105763
+Fig3a_prop1_eigenvalues,M_AT-SPD > 0,7,0.108717
+Fig3a_prop1_eigenvalues,M_AT-SPD > 0,8,0.109054
+Fig3a_prop1_eigenvalues,M_AT-SPD > 0,9,0.113701
+Fig3a_prop1_eigenvalues,M_AT-SPD > 0,10,0.120378
+Fig3a_prop1_eigenvalues,M_AT-SPD > 0,11,0.127666
+Fig3a_prop1_eigenvalues,M_AT-SPD > 0,12,0.131806
+Fig3a_prop1_eigenvalues,M_AT-SPD > 0,13,0.150315
+Fig3a_prop1_eigenvalues,M_AT-SPD > 0,14,0.187337
+Fig3a_prop1_eigenvalues,M_AT-SPD > 0,15,0.292281
+Fig3a_prop1_eigenvalues,M_AT-SPD > 0,16,0.34444
+Fig3a_prop1_eigenvalues,M_AT-SPD > 0,17,0.378302
+Fig3a_prop1_eigenvalues,M_AT-SPD > 0,18,0.40167
+Fig3a_prop1_eigenvalues,M_AT-SPD > 0,19,0.583359
+Fig3a_prop1_eigenvalues,M_AT-SPD > 0,20,0.643319
+Fig3a_prop1_eigenvalues,M_AT-SPD > 0,21,0.87152
+Fig3a_prop1_eigenvalues,M_AT-SPD > 0,22,1.349363
+Fig3a_prop1_eigenvalues,M_AT-SPD > 0,23,4.454453
+Fig3b_raincloud,48k w/o Z2-Flow (matched 7.1M),0,0.03169
+Fig3b_raincloud,48k w/o Z2-Flow (matched 7.1M),1,0.13862
+Fig3b_raincloud,48k w/o Z2-Flow (matched 7.1M),2,0.29383
+Fig3b_raincloud,48k w/o Z2-Flow (matched 7.1M),3,0.5923
+Fig3b_raincloud,48k w/o Z2-Flow (matched 7.1M),4,0.63608
+Fig3b_raincloud,48k w/o Z2-Flow (matched 7.1M),5,0.36841
+Fig3b_raincloud,48k w/o Z2-Flow (matched 7.1M),6,0.05455
+Fig3b_raincloud,48k w/o Z2-Flow (matched 7.1M),7,0.31719
+Fig3b_raincloud,48k w/o Z2-Flow (matched 7.1M),8,0.58868
+Fig3b_raincloud,48k w/o Z2-Flow (matched 7.1M),9,0.20227
+Fig3b_raincloud,48k w/o Z2-Flow (matched 7.1M),10,0.15941
+Fig3b_raincloud,48k w/o Z2-Flow (matched 7.1M),11,0.2815
+Fig3b_raincloud,48k w/o Z2-Flow (matched 7.1M),12,0.33674
+Fig3b_raincloud,48k w/o Z2-Flow (matched 7.1M),13,0.57743
+Fig3b_raincloud,48k w/o Z2-Flow (matched 7.1M),14,0.56639
+Fig3b_raincloud,48k w/o Z2-Flow (matched 7.1M),15,0.56689
+Fig3b_raincloud,48k w/o Z2-Flow (matched 7.1M),16,0.56982
+Fig3b_raincloud,48k w/o Z2-Flow (matched 7.1M),17,0.57412
+Fig3b_raincloud,48k w/o Z2-Flow (matched 7.1M),18,0.60863
+Fig3b_raincloud,48k w/o Z2-Flow (matched 7.1M),19,0.17714
+Fig3b_raincloud,48k w/o Z2-Flow (matched 7.1M),20,0.61831
+Fig3b_raincloud,48k w/o Z2-Flow (matched 7.1M),21,0.42145
+Fig3b_raincloud,48k w/o Z2-Flow (matched 7.1M),22,0.4566
+Fig3b_raincloud,48k w/o Z2-Flow (matched 7.1M),23,0.27143
+Fig3b_raincloud,48k w/o Z2-Flow (matched 7.1M),24,0.62054
+Fig3b_raincloud,48k w/o Z2-Flow (matched 7.1M),25,0.10763
+Fig3b_raincloud,48k w/o Z2-Flow (matched 7.1M),26,0.63805
+Fig3b_raincloud,48k w/o Z2-Flow (matched 7.1M),27,0.47438
+Fig3b_raincloud,48k w/o Z2-Flow (matched 7.1M),28,0.45364
+Fig3b_raincloud,48k w/o Z2-Flow (matched 7.1M),29,0.57412
+Fig3b_raincloud,48k w/o Z2-Flow (matched 7.1M),30,0.21291
+Fig3b_raincloud,48k w/o Z2-Flow (matched 7.1M),31,0.5682
+Fig3b_raincloud,48k w/o Z2-Flow (matched 7.1M),32,0.38724
+Fig3b_raincloud,48k w/o Z2-Flow (matched 7.1M),33,0.05352
+Fig3b_raincloud,48k w/o Z2-Flow (matched 7.1M),34,0.04421
+Fig3b_raincloud,48k w/o Z2-Flow (matched 7.1M),35,0.61308
+Fig3b_raincloud,48k w/o Z2-Flow (matched 7.1M),36,0.11736
+Fig3b_raincloud,48k w/o Z2-Flow (matched 7.1M),37,0.43581
+Fig3b_raincloud,48k w/o Z2-Flow (matched 7.1M),38,0.44396
+Fig3b_raincloud,48k w/o Z2-Flow (matched 7.1M),39,0.34429
+Fig3b_raincloud,48k w/o Z2-Flow (matched 7.1M),40,0.42336
+Fig3b_raincloud,48k w/o Z2-Flow (matched 7.1M),41,0.22547
+Fig3b_raincloud,48k w/o Z2-Flow (matched 7.1M),42,0.55542
+Fig3b_raincloud,48k w/o Z2-Flow (matched 7.1M),43,0.27497
+Fig3b_raincloud,48k w/o Z2-Flow (matched 7.1M),44,0.58656
+Fig3b_raincloud,48k w/o Z2-Flow (matched 7.1M),45,0.45102
+Fig3b_raincloud,48k w/o Z2-Flow (matched 7.1M),46,0.00556
+Fig3b_raincloud,48k w/o Z2-Flow (matched 7.1M),47,0.32674
+Fig3b_raincloud,48k w/o Z2-Flow (matched 7.1M),48,0.50929
+Fig3b_raincloud,48k w/o Z2-Flow (matched 7.1M),49,0.32594
+Fig3b_raincloud,48k w/o Z2-Flow (matched 7.1M),50,0.16705
+Fig3b_raincloud,48k w/o Z2-Flow (matched 7.1M),51,0.13304
+Fig3b_raincloud,48k w/o Z2-Flow (matched 7.1M),52,0.57641
+Fig3b_raincloud,48k w/o Z2-Flow (matched 7.1M),53,0.54599
+Fig3b_raincloud,48k w/o Z2-Flow (matched 7.1M),54,0.0693
+Fig3b_raincloud,48k w/o Z2-Flow (matched 7.1M),55,0.10076
+Fig3b_raincloud,48k w/o Z2-Flow (matched 7.1M),56,0.61395
+Fig3b_raincloud,48k w/o Z2-Flow (matched 7.1M),57,0.56116
+Fig3b_raincloud,48k w/o Z2-Flow (matched 7.1M),58,0.48052
+Fig3b_raincloud,"48k w/o M_AT-SPD (L2, best-of-4)",0,0.66975
+Fig3b_raincloud,"48k w/o M_AT-SPD (L2, best-of-4)",1,0.84277
+Fig3b_raincloud,"48k w/o M_AT-SPD (L2, best-of-4)",2,0.74504
+Fig3b_raincloud,"48k w/o M_AT-SPD (L2, best-of-4)",3,0.82384
+Fig3b_raincloud,"48k w/o M_AT-SPD (L2, best-of-4)",4,0.90021
+Fig3b_raincloud,"48k w/o M_AT-SPD (L2, best-of-4)",5,0.69409
+Fig3b_raincloud,"48k w/o M_AT-SPD (L2, best-of-4)",6,0.67702
+Fig3b_raincloud,"48k w/o M_AT-SPD (L2, best-of-4)",7,0.91262
+Fig3b_raincloud,"48k w/o M_AT-SPD (L2, best-of-4)",8,0.67141
+Fig3b_raincloud,"48k w/o M_AT-SPD (L2, best-of-4)",9,0.78681
+Fig3b_raincloud,"48k w/o M_AT-SPD (L2, best-of-4)",10,0.92845
+Fig3b_raincloud,"48k w/o M_AT-SPD (L2, best-of-4)",11,0.69746
+Fig3b_raincloud,"48k w/o M_AT-SPD (L2, best-of-4)",12,0.93686
+Fig3b_raincloud,"48k w/o M_AT-SPD (L2, best-of-4)",13,0.88896
+Fig3b_raincloud,"48k w/o M_AT-SPD (L2, best-of-4)",14,0.87762
+Fig3b_raincloud,"48k w/o M_AT-SPD (L2, best-of-4)",15,0.90026
+Fig3b_raincloud,"48k w/o M_AT-SPD (L2, best-of-4)",16,0.94582
+Fig3b_raincloud,"48k w/o M_AT-SPD (L2, best-of-4)",17,0.90896
+Fig3b_raincloud,"48k w/o M_AT-SPD (L2, best-of-4)",18,0.89866
+Fig3b_raincloud,"48k w/o M_AT-SPD (L2, best-of-4)",19,0.8155
+Fig3b_raincloud,"48k w/o M_AT-SPD (L2, best-of-4)",20,0.95487
+Fig3b_raincloud,"48k w/o M_AT-SPD (L2, best-of-4)",21,0.83134
+Fig3b_raincloud,"48k w/o M_AT-SPD (L2, best-of-4)",22,0.92197
+Fig3b_raincloud,"48k w/o M_AT-SPD (L2, best-of-4)",23,0.82462
+Fig3b_raincloud,"48k w/o M_AT-SPD (L2, best-of-4)",24,0.86735
+Fig3b_raincloud,"48k w/o M_AT-SPD (L2, best-of-4)",25,0.87386
+Fig3b_raincloud,"48k w/o M_AT-SPD (L2, best-of-4)",26,0.95919
+Fig3b_raincloud,"48k w/o M_AT-SPD (L2, best-of-4)",27,0.87815
+Fig3b_raincloud,"48k w/o M_AT-SPD (L2, best-of-4)",28,0.8626
+Fig3b_raincloud,"48k w/o M_AT-SPD (L2, best-of-4)",29,0.74729
+Fig3b_raincloud,"48k w/o M_AT-SPD (L2, best-of-4)",30,0.73972
+Fig3b_raincloud,"48k w/o M_AT-SPD (L2, best-of-4)",31,0.74435
+Fig3b_raincloud,"48k w/o M_AT-SPD (L2, best-of-4)",32,0.50254
+Fig3b_raincloud,"48k w/o M_AT-SPD (L2, best-of-4)",33,0.8513
+Fig3b_raincloud,"48k w/o M_AT-SPD (L2, best-of-4)",34,0.64224
+Fig3b_raincloud,"48k w/o M_AT-SPD (L2, best-of-4)",35,0.89142
+Fig3b_raincloud,"48k w/o M_AT-SPD (L2, best-of-4)",36,0.88043
+Fig3b_raincloud,"48k w/o M_AT-SPD (L2, best-of-4)",37,0.78995
+Fig3b_raincloud,"48k w/o M_AT-SPD (L2, best-of-4)",38,0.833
+Fig3b_raincloud,"48k w/o M_AT-SPD (L2, best-of-4)",39,0.90808
+Fig3b_raincloud,"48k w/o M_AT-SPD (L2, best-of-4)",40,0.69045
+Fig3b_raincloud,"48k w/o M_AT-SPD (L2, best-of-4)",41,0.81034
+Fig3b_raincloud,"48k w/o M_AT-SPD (L2, best-of-4)",42,0.89738
+Fig3b_raincloud,"48k w/o M_AT-SPD (L2, best-of-4)",43,0.86345
+Fig3b_raincloud,"48k w/o M_AT-SPD (L2, best-of-4)",44,0.62787
+Fig3b_raincloud,"48k w/o M_AT-SPD (L2, best-of-4)",45,0.82419
+Fig3b_raincloud,"48k w/o M_AT-SPD (L2, best-of-4)",46,0.63332
+Fig3b_raincloud,"48k w/o M_AT-SPD (L2, best-of-4)",47,0.83645
+Fig3b_raincloud,"48k w/o M_AT-SPD (L2, best-of-4)",48,0.82491
+Fig3b_raincloud,"48k w/o M_AT-SPD (L2, best-of-4)",49,0.90082
+Fig3b_raincloud,"48k w/o M_AT-SPD (L2, best-of-4)",50,0.84643
+Fig3b_raincloud,"48k w/o M_AT-SPD (L2, best-of-4)",51,0.79958
+Fig3b_raincloud,"48k w/o M_AT-SPD (L2, best-of-4)",52,0.86341
+Fig3b_raincloud,"48k w/o M_AT-SPD (L2, best-of-4)",53,0.94749
+Fig3b_raincloud,"48k w/o M_AT-SPD (L2, best-of-4)",54,0.90243
+Fig3b_raincloud,"48k w/o M_AT-SPD (L2, best-of-4)",55,0.72035
+Fig3b_raincloud,"48k w/o M_AT-SPD (L2, best-of-4)",56,0.88669
+Fig3b_raincloud,"48k w/o M_AT-SPD (L2, best-of-4)",57,0.87148
+Fig3b_raincloud,"48k w/o M_AT-SPD (L2, best-of-4)",58,0.80191
+Fig3b_raincloud,Z2-SpinFlow (argmax),0,0.3206
+Fig3b_raincloud,Z2-SpinFlow (argmax),1,0.91841
+Fig3b_raincloud,Z2-SpinFlow (argmax),2,0.81482
+Fig3b_raincloud,Z2-SpinFlow (argmax),3,0.61601
+Fig3b_raincloud,Z2-SpinFlow (argmax),4,0.72479
+Fig3b_raincloud,Z2-SpinFlow (argmax),5,0.75439
+Fig3b_raincloud,Z2-SpinFlow (argmax),6,0.44582
+Fig3b_raincloud,Z2-SpinFlow (argmax),7,0.87837
+Fig3b_raincloud,Z2-SpinFlow (argmax),8,0.63709
+Fig3b_raincloud,Z2-SpinFlow (argmax),9,0.53635
+Fig3b_raincloud,Z2-SpinFlow (argmax),10,0.91279
+Fig3b_raincloud,Z2-SpinFlow (argmax),11,0.50788
+Fig3b_raincloud,Z2-SpinFlow (argmax),12,0.92979
+Fig3b_raincloud,Z2-SpinFlow (argmax),13,0.75934
+Fig3b_raincloud,Z2-SpinFlow (argmax),14,0.86345
+Fig3b_raincloud,Z2-SpinFlow (argmax),15,0.86271
+Fig3b_raincloud,Z2-SpinFlow (argmax),16,0.93929
+Fig3b_raincloud,Z2-SpinFlow (argmax),17,0.92911
+Fig3b_raincloud,Z2-SpinFlow (argmax),18,0.8982
+Fig3b_raincloud,Z2-SpinFlow (argmax),19,0.89377
+Fig3b_raincloud,Z2-SpinFlow (argmax),20,0.93378
+Fig3b_raincloud,Z2-SpinFlow (argmax),21,0.40446
+Fig3b_raincloud,Z2-SpinFlow (argmax),22,0.90928
+Fig3b_raincloud,Z2-SpinFlow (argmax),23,0.85246
+Fig3b_raincloud,Z2-SpinFlow (argmax),24,0.8713
+Fig3b_raincloud,Z2-SpinFlow (argmax),25,0.86558
+Fig3b_raincloud,Z2-SpinFlow (argmax),26,0.95754
+Fig3b_raincloud,Z2-SpinFlow (argmax),27,0.88687
+Fig3b_raincloud,Z2-SpinFlow (argmax),28,0.72571
+Fig3b_raincloud,Z2-SpinFlow (argmax),29,0.82704
+Fig3b_raincloud,Z2-SpinFlow (argmax),30,0.85621
+Fig3b_raincloud,Z2-SpinFlow (argmax),31,0.6687
+Fig3b_raincloud,Z2-SpinFlow (argmax),32,0.7758
+Fig3b_raincloud,Z2-SpinFlow (argmax),33,0.89183
+Fig3b_raincloud,Z2-SpinFlow (argmax),34,0.50817
+Fig3b_raincloud,Z2-SpinFlow (argmax),35,0.86115
+Fig3b_raincloud,Z2-SpinFlow (argmax),36,0.55051
+Fig3b_raincloud,Z2-SpinFlow (argmax),37,0.58761
+Fig3b_raincloud,Z2-SpinFlow (argmax),38,0.85154
+Fig3b_raincloud,Z2-SpinFlow (argmax),39,0.51984
+Fig3b_raincloud,Z2-SpinFlow (argmax),40,0.69928
+Fig3b_raincloud,Z2-SpinFlow (argmax),41,0.79436
+Fig3b_raincloud,Z2-SpinFlow (argmax),42,0.88543
+Fig3b_raincloud,Z2-SpinFlow (argmax),43,0.8805
+Fig3b_raincloud,Z2-SpinFlow (argmax),44,0.60708
+Fig3b_raincloud,Z2-SpinFlow (argmax),45,0.81419
+Fig3b_raincloud,Z2-SpinFlow (argmax),46,0.60799
+Fig3b_raincloud,Z2-SpinFlow (argmax),47,0.7221
+Fig3b_raincloud,Z2-SpinFlow (argmax),48,0.80621
+Fig3b_raincloud,Z2-SpinFlow (argmax),49,0.84696
+Fig3b_raincloud,Z2-SpinFlow (argmax),50,0.81114
+Fig3b_raincloud,Z2-SpinFlow (argmax),51,0.62226
+Fig3b_raincloud,Z2-SpinFlow (argmax),52,0.85161
+Fig3b_raincloud,Z2-SpinFlow (argmax),53,0.46687
+Fig3b_raincloud,Z2-SpinFlow (argmax),54,0.84273
+Fig3b_raincloud,Z2-SpinFlow (argmax),55,0.03635
+Fig3b_raincloud,Z2-SpinFlow (argmax),56,0.87722
+Fig3b_raincloud,Z2-SpinFlow (argmax),57,0.91363
+Fig3b_raincloud,Z2-SpinFlow (argmax),58,0.86006
+Fig3b_raincloud,Z2-SpinFlow (best-of-4),0,0.56897
+Fig3b_raincloud,Z2-SpinFlow (best-of-4),1,0.91841
+Fig3b_raincloud,Z2-SpinFlow (best-of-4),2,0.81482
+Fig3b_raincloud,Z2-SpinFlow (best-of-4),3,0.73187
+Fig3b_raincloud,Z2-SpinFlow (best-of-4),4,0.86613
+Fig3b_raincloud,Z2-SpinFlow (best-of-4),5,0.79098
+Fig3b_raincloud,Z2-SpinFlow (best-of-4),6,0.67194
+Fig3b_raincloud,Z2-SpinFlow (best-of-4),7,0.89893
+Fig3b_raincloud,Z2-SpinFlow (best-of-4),8,0.63709
+Fig3b_raincloud,Z2-SpinFlow (best-of-4),9,0.6616
+Fig3b_raincloud,Z2-SpinFlow (best-of-4),10,0.94039
+Fig3b_raincloud,Z2-SpinFlow (best-of-4),11,0.50788
+Fig3b_raincloud,Z2-SpinFlow (best-of-4),12,0.92979
+Fig3b_raincloud,Z2-SpinFlow (best-of-4),13,0.89892
+Fig3b_raincloud,Z2-SpinFlow (best-of-4),14,0.86345
+Fig3b_raincloud,Z2-SpinFlow (best-of-4),15,0.8842
+Fig3b_raincloud,Z2-SpinFlow (best-of-4),16,0.93929
+Fig3b_raincloud,Z2-SpinFlow (best-of-4),17,0.92911
+Fig3b_raincloud,Z2-SpinFlow (best-of-4),18,0.8982
+Fig3b_raincloud,Z2-SpinFlow (best-of-4),19,0.89377
+Fig3b_raincloud,Z2-SpinFlow (best-of-4),20,0.93378
+Fig3b_raincloud,Z2-SpinFlow (best-of-4),21,0.55951
+Fig3b_raincloud,Z2-SpinFlow (best-of-4),22,0.91127
+Fig3b_raincloud,Z2-SpinFlow (best-of-4),23,0.85246
+Fig3b_raincloud,Z2-SpinFlow (best-of-4),24,0.89906
+Fig3b_raincloud,Z2-SpinFlow (best-of-4),25,0.89351
+Fig3b_raincloud,Z2-SpinFlow (best-of-4),26,0.95754
+Fig3b_raincloud,Z2-SpinFlow (best-of-4),27,0.88687
+Fig3b_raincloud,Z2-SpinFlow (best-of-4),28,0.88911
+Fig3b_raincloud,Z2-SpinFlow (best-of-4),29,0.8702
+Fig3b_raincloud,Z2-SpinFlow (best-of-4),30,0.85621
+Fig3b_raincloud,Z2-SpinFlow (best-of-4),31,0.6687
+Fig3b_raincloud,Z2-SpinFlow (best-of-4),32,0.7758
+Fig3b_raincloud,Z2-SpinFlow (best-of-4),33,0.90247
+Fig3b_raincloud,Z2-SpinFlow (best-of-4),34,0.59997
+Fig3b_raincloud,Z2-SpinFlow (best-of-4),35,0.90865
+Fig3b_raincloud,Z2-SpinFlow (best-of-4),36,0.78873
+Fig3b_raincloud,Z2-SpinFlow (best-of-4),37,0.70864
+Fig3b_raincloud,Z2-SpinFlow (best-of-4),38,0.85154
+Fig3b_raincloud,Z2-SpinFlow (best-of-4),39,0.93963
+Fig3b_raincloud,Z2-SpinFlow (best-of-4),40,0.76359
+Fig3b_raincloud,Z2-SpinFlow (best-of-4),41,0.79436
+Fig3b_raincloud,Z2-SpinFlow (best-of-4),42,0.91075
+Fig3b_raincloud,Z2-SpinFlow (best-of-4),43,0.89707
+Fig3b_raincloud,Z2-SpinFlow (best-of-4),44,0.68899
+Fig3b_raincloud,Z2-SpinFlow (best-of-4),45,0.81419
+Fig3b_raincloud,Z2-SpinFlow (best-of-4),46,0.63525
+Fig3b_raincloud,Z2-SpinFlow (best-of-4),47,0.81659
+Fig3b_raincloud,Z2-SpinFlow (best-of-4),48,0.80621
+Fig3b_raincloud,Z2-SpinFlow (best-of-4),49,0.87096
+Fig3b_raincloud,Z2-SpinFlow (best-of-4),50,0.85684
+Fig3b_raincloud,Z2-SpinFlow (best-of-4),51,0.791
+Fig3b_raincloud,Z2-SpinFlow (best-of-4),52,0.88976
+Fig3b_raincloud,Z2-SpinFlow (best-of-4),53,0.93059
+Fig3b_raincloud,Z2-SpinFlow (best-of-4),54,0.91591
+Fig3b_raincloud,Z2-SpinFlow (best-of-4),55,0.64946
+Fig3b_raincloud,Z2-SpinFlow (best-of-4),56,0.90029
+Fig3b_raincloud,Z2-SpinFlow (best-of-4),57,0.91363
+Fig3b_raincloud,Z2-SpinFlow (best-of-4),58,0.87047
+Fig3c_fock_j2c,RGD1-174 Clf+Mix Fock,0,29.56
+Fig3c_fock_j2c,RGD1-174 SpinFlow Fock,0,19.03
+Fig3c_fock_j2c,48k L2 Exact J2c kcal,0,8.340283544279197
+Fig3c_fock_j2c,Z2-SpinFlow MAT-SPD Exact J2c kcal,0,7.87
+Fig3d_forest_auroc,Z2-SpinFlow,Test287/RGD500,"0.9819 [0.9577, 1.0000] / 0.9681 [0.9412, 0.9950]"
+Fig3d_forest_auroc,GFN2-xTB -Gap,Test287/RGD500,"0.9415 [0.8991, 0.9839] / 0.9429 [0.9075, 0.9783]"
+Fig3d_forest_auroc,GFN2-xTB NFOD,Test287/RGD500,"0.9421 [0.8998, 0.9843] / 0.9371 [0.9000, 0.9741]"
+Fig3d_forest_auroc,Geom-RF,Test287/RGD500,"0.8945 [0.8392, 0.9499] / 0.8239 [0.7666, 0.8811]"
+Fig3d_forest_auroc,Geom-GBDT,Test287/RGD500,"0.8822 [0.8242, 0.9403] / 0.8237 [0.7664, 0.8809]"

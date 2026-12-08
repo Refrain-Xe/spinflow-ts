@@ -1,0 +1,49 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "spinflow-ts"
+version = "1.0.0"
+description = "Equivariant spin-flow and orbital-manifold transport resolving silent spin-symmetry locking in reactive chemistry"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+authors = [
+  { name = "Yang Li", email = "ly3069777195@outlook.com" },
+  { name = "Chengyi Yang", email = "202509240114@csust.edu.cn" },
+  { name = "Fangyuan Zhou", email = "avaitberg@outlook.com" },
+  { name = "Wenkun Luo", email = "wenkun_luo@csust.edu.cn" },
+  { name = "Jun Zhou", email = "zhoujun@csust.edu.cn" },
+]
+dependencies = [
+  "numpy>=1.24",
+  "scipy>=1.10",
+  "torch>=2.1",
+  "matplotlib>=3.7",
+  "openpyxl>=3.1",
+  "pillow>=10.0",
+]
+
+[project.optional-dependencies]
+qc = [
+  "pyscf>=2.5",
+  "ase>=3.22",
+  "sella>=2.3",
+  "scikit-learn>=1.3",
+]
+dev = [
+  "pytest>=7.4",
+]
+
+[tool.setuptools]
+packages = ["remote_ref", "dft_scf_flow"]
+package-dir = { remote_ref = "remote_ref", dft_scf_flow = "remote_ref" }
+
+[tool.setuptools.package-data]
+remote_ref = ["*.json"]
+dft_scf_flow = ["*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-v"

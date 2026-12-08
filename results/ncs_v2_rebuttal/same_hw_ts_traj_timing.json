@@ -1,0 +1,200 @@
+{
+  "summary": {
+    "minao": {
+      "n": 6,
+      "total_wall_s": 855.0466568218544,
+      "mean_wall_s": 142.50777613697574,
+      "mean_focks": 107.33333333333333
+    },
+    "prev_naive": {
+      "n": 6,
+      "total_wall_s": 747.465736176353,
+      "mean_wall_s": 124.57762269605882,
+      "mean_focks": 92.66666666666667
+    },
+    "uks_mix0_prev": {
+      "n": 6,
+      "total_wall_s": 1280.0211102180183,
+      "mean_wall_s": 213.33685170300305,
+      "mean_focks": 134.16666666666666
+    },
+    "spinflow_gext": {
+      "n": 6,
+      "total_wall_s": 846.9000750044361,
+      "mean_wall_s": 141.15001250073934,
+      "mean_focks": 99.66666666666667
+    },
+    "speedup_spinflow_vs_minao": 1.0096192951894303,
+    "speedup_spinflow_vs_uks_mix0_prev": 1.5114192901816823
+  },
+  "rows": [
+    {
+      "sid": 98,
+      "is_bs_gt": false,
+      "arm": "minao",
+      "wall_s": 137.25151397287846,
+      "total_focks": 98
+    },
+    {
+      "sid": 100,
+      "is_bs_gt": false,
+      "arm": "minao",
+      "wall_s": 127.03235718002543,
+      "total_focks": 94
+    },
+    {
+      "sid": 101,
+      "is_bs_gt": false,
+      "arm": "minao",
+      "wall_s": 172.90086894808337,
+      "total_focks": 136
+    },
+    {
+      "sid": 99,
+      "is_bs_gt": true,
+      "arm": "minao",
+      "wall_s": 140.2663221717812,
+      "total_focks": 106
+    },
+    {
+      "sid": 103,
+      "is_bs_gt": true,
+      "arm": "minao",
+      "wall_s": 149.48445053119212,
+      "total_focks": 114
+    },
+    {
+      "sid": 345,
+      "is_bs_gt": true,
+      "arm": "minao",
+      "wall_s": 128.11114401789382,
+      "total_focks": 96
+    },
+    {
+      "sid": 98,
+      "is_bs_gt": false,
+      "arm": "prev_naive",
+      "wall_s": 111.30699046421796,
+      "total_focks": 82
+    },
+    {
+      "sid": 100,
+      "is_bs_gt": false,
+      "arm": "prev_naive",
+      "wall_s": 114.14575482625514,
+      "total_focks": 84
+    },
+    {
+      "sid": 101,
+      "is_bs_gt": false,
+      "arm": "prev_naive",
+      "wall_s": 146.95193522190675,
+      "total_focks": 112
+    },
+    {
+      "sid": 99,
+      "is_bs_gt": true,
+      "arm": "prev_naive",
+      "wall_s": 121.94771772157401,
+      "total_focks": 90
+    },
+    {
+      "sid": 103,
+      "is_bs_gt": true,
+      "arm": "prev_naive",
+      "wall_s": 130.3866324396804,
+      "total_focks": 98
+    },
+    {
+      "sid": 345,
+      "is_bs_gt": true,
+      "arm": "prev_naive",
+      "wall_s": 122.72670550271869,
+      "total_focks": 90
+    },
+    {
+      "sid": 98,
+      "is_bs_gt": false,
+      "arm": "uks_mix0_prev",
+      "wall_s": 178.3843376110308,
+      "total_focks": 107
+    },
+    {
+      "sid": 100,
+      "is_bs_gt": false,
+      "arm": "uks_mix0_prev",
+      "wall_s": 183.25062314793468,
+      "total_focks": 111
+    },
+    {
+      "sid": 101,
+      "is_bs_gt": false,
+      "arm": "uks_mix0_prev",
+      "wall_s": 234.6905194958672,
+      "total_focks": 150
+    },
+    {
+      "sid": 99,
+      "is_bs_gt": true,
+      "arm": "uks_mix0_prev",
+      "wall_s": 185.08001322019845,
+      "total_focks": 113
+    },
+    {
+      "sid": 103,
+      "is_bs_gt": true,
+      "arm": "uks_mix0_prev",
+      "wall_s": 316.0621996629052,
+      "total_focks": 213
+    },
+    {
+      "sid": 345,
+      "is_bs_gt": true,
+      "arm": "uks_mix0_prev",
+      "wall_s": 182.553417080082,
+      "total_focks": 111
+    },
+    {
+      "sid": 98,
+      "is_bs_gt": false,
+      "arm": "spinflow_gext",
+      "wall_s": 119.05288570607081,
+      "total_focks": 86
+    },
+    {
+      "sid": 100,
+      "is_bs_gt": false,
+      "arm": "spinflow_gext",
+      "wall_s": 114.37944771628827,
+      "total_focks": 82
+    },
+    {
+      "sid": 101,
+      "is_bs_gt": false,
+      "arm": "spinflow_gext",
+      "wall_s": 146.97392488224432,
+      "total_focks": 110
+    },
+    {
+      "sid": 99,
+      "is_bs_gt": true,
+      "arm": "spinflow_gext",
+      "wall_s": 123.31293284334242,
+      "total_focks": 90
+    },
+    {
+      "sid": 103,
+      "is_bs_gt": true,
+      "arm": "spinflow_gext",
+      "wall_s": 184.69792181858793,
+      "total_focks": 126
+    },
+    {
+      "sid": 345,
+      "is_bs_gt": true,
+      "arm": "spinflow_gext",
+      "wall_s": 158.48296203790233,
+      "total_focks": 104
+    }
+  ]
+}

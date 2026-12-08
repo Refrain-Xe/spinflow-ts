@@ -1,0 +1,31 @@
+{
+  "n_molecules": 24,
+  "omp_threads": 16,
+  "cpu_model": "AMD Ryzen 9 9950X (16 threads)",
+  "gpu_nn_device": "NVIDIA GeForce RTX 4060 Ti",
+  "nn_ms_per_mol_batched": 32.11208318001203,
+  "n_stab_unstable": 7,
+  "n_flagged": 7,
+  "tp_unstable": 6,
+  "denovo": {
+    "classical_s": 2204.723365515005,
+    "clf_mix_s": 949.0831718900122,
+    "spinflow_s": 1110.9019176199913,
+    "speedup_spinflow_vs_classical": 1.9846246824728044,
+    "speedup_spinflow_vs_clf_mix": 0.8543357040226724
+  },
+  "audit": {
+    "classical_audit_s": 1553.3598984121345,
+    "spinflow_audit_s": 673.0723716983456,
+    "speedup_spinflow_vs_classical_audit": 2.3078645978181855
+  },
+  "unstable_only": {
+    "n": 7,
+    "classical_uks_plus_stab_s": 682.0988541985862,
+    "clf_mix_uks_plus_rks_s": 423.5221458863123,
+    "spinflow_total_s": 514.473826729565,
+    "mean_focks_cl_uks_only": 36.714285714285715,
+    "mean_focks_clf_mix": 58.714285714285715,
+    "mean_focks_spinflow": 77.85714285714286
+  }
+}

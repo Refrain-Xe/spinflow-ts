@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this software or benchmark data, please cite our manuscript."
+title: "Equivariant spin-flow resolves silent spin-symmetry locking in reactive chemistry"
+type: software
+license: MIT
+repository-code: "https://github.com/Refrain-Xe/spinflow-ts"
+authors:
+  - family-names: "Li"
+    given-names: "Yang"
+    orcid: "https://orcid.org/0009-0005-2070-2282"
+    affiliation: "Hunan Provincial Key Laboratory of Cytochemistry & Hunan Provincial Key Laboratory of Materials Protection for Electric Power and Transportation, School of Chemistry and Pharmaceutical Engineering, Changsha University of Science and Technology, Changsha 410114, China"
+  - family-names: "Yang"
+    given-names: "Chengyi"
+    orcid: "https://orcid.org/0009-0007-1966-8042"
+    affiliation: "Hunan Provincial Key Laboratory of Cytochemistry & Hunan Provincial Key Laboratory of Materials Protection for Electric Power and Transportation, School of Chemistry and Pharmaceutical Engineering, Changsha University of Science and Technology, Changsha 410114, China"
+  - family-names: "Zhou"
+    given-names: "Fangyuan"
+    orcid: "https://orcid.org/0009-0009-8352-3395"
+    affiliation: "College of Chemistry and Chemical Engineering, Central South University, Changsha 410083, China"
+  - family-names: "Luo"
+    given-names: "Wenkun"
+    orcid: "https://orcid.org/0000-0002-7786-6975"
+    affiliation: "Hunan Provincial Key Laboratory of Cytochemistry & Hunan Provincial Key Laboratory of Materials Protection for Electric Power and Transportation, School of Chemistry and Pharmaceutical Engineering, Changsha University of Science and Technology, Changsha 410114, China"
+  - family-names: "Zhou"
+    given-names: "Jun"
+    email: "zhoujun@csust.edu.cn"
+    affiliation: "Hunan Provincial Key Laboratory of Cytochemistry & Hunan Provincial Key Laboratory of Materials Protection for Electric Power and Transportation, School of Chemistry and Pharmaceutical Engineering, Changsha University of Science and Technology, Changsha 410114, China"
+keywords:
+  - equivariant neural networks
+  - flow matching
+  - density functional theory
+  - broken-symmetry DFT
+  - transition states
+  - quantum chemistry
+  - machine-learning interatomic potentials
